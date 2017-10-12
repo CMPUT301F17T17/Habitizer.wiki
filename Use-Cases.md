@@ -66,5 +66,21 @@
    * 5 km
    * highlight among others
 ***
+11. Follow participant
+* Allow participant requests to follow other participants
+***
+12.Accept follow request
+* Participant can agree or disagree 
+13            | View follows
+:-----------: | :----------------
+Title         | View follows
+Primary Actor | User
+Goal          | Edit follows
+Trigger       | Click on follows
+Precondition  | want to edit follows, or go follows' mainpage
+Postcondition | Follows edited(add or remove).
+Basic Flow    | <ol><li>Click Follows Button in MainPage</li><li>Goes to a new page that display lists of follows in several pages.</li><li>User add or remove follows</li><li>User can click follows' portait to go to their mainpage</li><li>User click on the pull down menu</li></ol>
+Exceptions    | <ul><li></li></ul>
+
 
 
