@@ -69,8 +69,18 @@
 11. Follow participant
 * Allow participant requests to follow other participants
 ***
-12.Accept follow request
-* Participant can agree or disagree 
+12            | Accept follow request
+:-----------: | :----------------
+Title         | Accept follow request
+Primary Actor | User
+Goal          | Allow participant agree or disagree a follow request
+Trigger       | Click on Approve or Reject in notification.
+Precondition  | participant logs in and receives follow request notification.
+Postcondition | follow request approved or rejected, and requesting participant cannot see receiving participant's habit and habit event.
+Basic Flow    | <ol><li>A notification of follow request displayed.</li><li>Click "Approve" or "Reject" to agree or disagree the follow request.</li><li>If approved, the receiving participant will be added into requesting participant following list, and requesting participant will be added into receiving participant follower list.</li><li>If rejected,
+ removes the request.</li><li>receiving participant's habit and habit event can be saw by requesting participant.</li></ol>
+Exceptions    | 
+
 ***
 13            | View follows
 :-----------: | :----------------
