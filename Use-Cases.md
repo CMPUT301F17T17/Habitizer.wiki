@@ -46,6 +46,19 @@
 * can do offline
    * syncs when connected
 ***
+7. View Habit event
+* edit comment, photo, location
+* view history (changes)
+***
+8. Delete Habit Event
+* removes all history(?)
+***
+9. View profile
+* edit profile general information(?)
+   * Name, portrait, signature, birthday, gender
+* account security information(?)
+   * password, security question
+***
 10. View Habit map
 * from filtered list (?)
 * recent
