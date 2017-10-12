@@ -83,4 +83,18 @@ Basic Flow    | <ol><li>Click Follows Button in MainPage</li><li>Goes to a new p
 Exceptions    | <ul><li></li></ul>
 
 
+### UC 01.01
+Item          | Description
+:-----------: | :----------------
+Title         |   Add Mood Event
+Primary Actor | User
+Goal          | Add a mood event for the user
+Trigger       | Click on add mood event button
+Precondition  | Want to record a mood event
+Postcondition | Mood event added and shows the date and time,  a required emotional state, optional trigger, and optional social situation. Emotional states has been chosen(anger, confusion, disgust, fear, happiness, sadness, shame, and surprise).
+Basic Flow    | <ol><li>Click Add Button in MainPage</li><li>System start a new activity which allows user to input text, add pic, choose mood state, social situation, trigger and location.</li><li>User input text</li><li>User add picture</li><li>User click on the pull down menu</li><li>System shows the items in the pull down menu for user to choose</li><li>User choose a mood state given by the system</li><li>User click on the Social Situation pull down menu</li><li>System shows the social situation for user to choose</li><li>User choose a social situation</li><li>User input the trigger</li><li>User click on the Current Location Check Box Or User Click Choose A location On Map</li><li>System switch to a new activity which shows the map</li><li>User long tap to choose location</li><li>System save the location</li><li>User Click the Current Time CheckBox or set Time byself</li><li>System save the Time</li><li>User click on the ‘check’ button on the top right corner</li><li>System change the activity to the main activity and shows the current mood event of the user and most recent mood event of user's follow</li></ol>
+Exceptions    | <ul><li>Can’t add mood event</li><li>The size of picture exceeds the limit</li></ul>
+Related Use Cases | UC 02.01.01 & UC 02.02.01 & UC 02.03.01 & UC 02.04.01 
+Related User Stories | US 01.01.01 & US 01.01.02 & US 02.04.01
+Test Cases    | 
 
