@@ -211,83 +211,95 @@ Related Artifacts |View Profile
 Notes | 
 Open Issues |
 ***
-11. View Habit map
-* from filtered list (?)
-* recent
-* following / own close by
-   * 5 km
-   * highlight among others
-***
-11           | View Habit map
+11            | View Habit map
 :-----------: | :----------------
 Use Case Name | View Habit map
 Primary Actor | Participant
-Goal          | View other participants that recently logged in within 5km in the map.
-Trigger       | Clicking "Habit Map" to see other participants.
-Precondition  | participant logs in and APP gets his location, participant want to see if anyone nearby.
-Postcondition | A list of participants highlighted in the map.
-Basic Flow    | <ol><li>APP gets location of the participant.</li><li>Participant fills the filtered list.</li><li>Other participants who satisfied the filtered list within 5km are highlighted in the map</li></ol>
-Exceptions    | 
+Goal          | View habits by location.
+Trigger       | Clicking Habit Map pull up on the bottom of Feed page.
+Precondition  | participant is on Feeds page and optionally has some filters set.
+Postcondition | The filtered list appears on the shown map
+Basic Flow    | <ol><li>APP gets location of the participant.</li><li>Events that satisfied the filtered list are on in the map with user as the center</li><li>On the map page, click "nearby" to highlight all events on the filtered list withing 5 km.</li><li>Can view the habit event by clicking on it on the map -> ViewHabitEvent</li></li></ol>
+Exceptions    | GPS offline: Error is shown and map is not opened.
 Qualities | 
-Constraints | 
+Constraints | Events without location do not appear on the map.
 Includes |
 Extends |
-Related Artifacts |
+Related Artifacts | ViewFeed, SeeProfile
 Notes | 
 Open Issues |
 ***
 12            | Follow participant
 :-----------: | :----------------
-Use Case Name | Follow participant
-Primary Actor | Participant
-Goal          | Allow participant requests to follow other participants.
-Trigger       | Allow participant follow other participants by clicking "Follow".
-Precondition  | participant logs in and know the user name of other participants that he wants to follow.
+Use Case Name | FollowParticipant
+Primary Actor | Participant, recieving Participant
+Goal          | Allow participant to request to follow other participants.
+Trigger       | Clicking "Follow" when looking at a Participant's profile.
+Precondition  | participant is on the profile of an unfollowed participant.
 Postcondition | A request send to receiving participant, and the receiving participant has ability to approve or reject.
-Basic Flow    | <ol><li>Requesting participant enter the username of receiving participant.</li><li>Click receiving participant's portrait and go to his mainpage that habit and habit event are hidden.</li><li>Click the "Follow" button.</li><li>The APP send request to receiving participant.</li></ol>
+Basic Flow    | <ol><li>The APP sends a request to receiving participant.</li><li>The follow button is changed to "request sent"</li><li>Participant's request appears on the recieving participant's requests page</li><li>Also appears on the participant's sent Requests page</li><li>Participant is sent back to the previous social page</li></ol>
 Exceptions    | 
-Qualities | 
+Qualities | The follow button is dynamic in that it changes according to follow status
 Constraints | 
 Includes |
 Extends |
-Related Artifacts |
+Related Artifacts | SeeProfile, ViewFollows
 Notes | 
 Open Issues |
 
 ***
-13            | Accept follow request
+13            | Handle a follow request
 :-----------: | :----------------
-Use Case Name | Accept follow request
-Primary Actor | Participant
-Goal          | Allow participant agree or disagree a follow request
-Trigger       | Click on Approve or Reject in notification.
-Precondition  | participant logs in and receives follow request notification.
-Postcondition | follow request approved or rejected, and requesting participant cannot see receiving participant's habit and habit event.
-Basic Flow    | <ol><li>A notification of follow request displayed.</li><li>Click "Approve" or "Reject" to agree or disagree the follow request.</li><li>If approved, the receiving participant will be added into requesting participant following list, and requesting participant will be added into receiving participant follower list.</li><li>If rejected, removes the request.</li><li>receiving participant's habit and habit event can be saw by requesting participant.</li></ol>
+Use Case Name | HandleFollowRequest
+Primary Actor | Participant, Requesting Participant
+Goal          | Allow participant to agree or disagree a follow request, and notify Requesting Participant of the result.
+Trigger       | Social -> Requests -> Click on Approve or Reject on any Participant.
+Precondition  | participant has received a follow request notification.
+Postcondition | follow request either approved or rejected, and depending on that, requesting participant can/not see participant's habit events.
+Basic Flow    | <ol><li>A notification of follow request displayed.</li><li>Click "Approve" or "Reject" to agree or disagree the follow request.</li><li>If approved, the receiving participant will be added into requesting participant following list, and requesting participant will be added into receiving participant follower list.</li><li>receiving participant's habit and habit event can be saw by requesting participant.</li><li>If rejected, removes the request.</li><li>Requesting participant has the reqeust removed from their sent requests page.</li></ol>
 Exceptions    | 
-Qualities | 
+Qualities | Adds exclusivity to who can see the participant's activity, and whose activities the participant can see
 Constraints | 
 Includes |
 Extends |
-Related Artifacts |
+Related Artifacts | SeeProfile
 Notes | 
 Open Issues |
-
 ***
+
 14            | View follows
 :-----------: | :----------------
-Title         | View follows
+Title         | ViewFollows
 Primary Actor | Participant
-Goal          | Edit follows
-Trigger       | Click on follows
-Precondition  | want to edit follows, or go follows' mainpage
-Postcondition | Follows edited(add or remove) and follows checked.
-Basic Flow    | <ol><li>Click Follows Button in MainPage</li><li>Goes to a new page that display lists of follows in several pages.</li><li>Participant add or remove follows</li><li>Participant can click follows' portait to go to their mainpage</li><li>Participant click on the pull down menu</li></ol>
-Exceptions    | <ol><li>TEST</li></ol>
-Qualities | 
+Goal          | Look at a list following participants or participants the Participant follows
+Trigger       | Click on Social -> following/ followers
+Precondition  | Participant wants to see the list of current connected Participants
+Postcondition | Participant sees the desired list
+Basic Flow    | <ol><li>Participant sees a list of other Participants</li><li>If on following list, User can see a drop down menu to:<ol><li>Unfollow, requires confirmation</li><li>See profile, -> SeeProfile</li></ol></li><li>If on follower, User can click one to see their profile, -> SeeProfile</li></ol>
+Exceptions    | Offline error: cannot SeeProfile while offline.
+Qualities | Unfollow will sync when connected. All feed by unfollowed user will be deleted from local offline feed.
+Constraints | Cannot view profile offline.
+Includes |
+Extends |
+Related Artifacts | SeeProfile
+Notes | 
+Open Issues |
+***
+15            | Search Participant
+:-----------: | :----------------
+Title         | SearchParticipant
+Primary Actor | Participant
+Goal          | Find a Participant
+Trigger       | Click on Social, type something on the bottom search bar, and press enter
+Precondition  | Participant wants find another participant whether connected or not.
+Postcondition | On success, Participant sees a list of participants matching the search.
+Basic Flow    | <ol><li>Participant can click on any user in the list to do -> SeeProfile</li></ol>
+Exceptions    | Disconnection error: If disconnected after search, cannot see profile, Participant is returned to previous Social page.
+Qualities | Searched locally when offline, else searches from all Participants online.
 Constraints | 
 Includes |
 Extends |
-Related Artifacts |
+Related Artifacts | SeeProfile
 Notes | 
 Open Issues |
+
