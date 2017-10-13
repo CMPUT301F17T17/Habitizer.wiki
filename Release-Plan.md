@@ -1,0 +1,43 @@
+This page will be updated when the 
+<h1>Half-Way Prototype</h1> 
+The following user stories and user cases should be achieved for project part 4:<br />
+<br>
+<strong>Oct 13 - Nov 13</strong><br />
+<br>
+<ul>
+<li>User sign in and register (including account loading and storage)</li>
+<li>A main page showing user habits list with Feed tab, Social tab and a create habit button</li> 
+<li><strong>Use Case 1</strong> - Add a Habit</li>
+<li>Adjustable importance rating for each new created habit with max(5) as default</li>
+<li><strong>Use Case 2</strong> - View a Habit</li>
+<li><strong>Use Case 3</strong> - Edit a Habit</li>
+<li><strong>Use Case 4</strong> - Delete a Habit</li>
+<li><strong>Use Case 5</strong> - View daily habit schedule</li>
+<li>Habit events pop-up notification</li>
+<li><strong>Use Case 6</strong> - Add Habit Event to Habit</li>
+<li><strong>Use Case 7</strong> - View Habit Event to Habit</li>
+<li><strong>Use Case 8</strong> - View Habit Event to Habit</li>
+<li><strong>Use Case 9</strong> - View profile</li>
+</ul>
+<hr>
+<h1>Final Prototype</h1> 
+The following user stories and user cases need to be done for project part 5:<br />
+<br>
+<strong>Nov 14 - Dec 4</strong> <br />
+<br>
+<ul>
+<li>A Social page contains Following, Followers, Requests and Sent Requests buttons link to different Use Cases 
+<li><strong>Use Case 13</strong> - View Follows</li>
+<li>Search other Participant by keywords such as username and habits</li>
+<li><strong>Use Case 11</strong> - Follow Participant</li>
+<li><strong>Use Case 12</strong> - Accept Follow Request</li>
+<li>A Feed page contains a list of followers who are closed to User</li>
+<li><strong>Use Case 10</strong> - View Habit map</li>
+</ul>
+<hr>
+<h2>"Wow" Factor</h2>
+Non-trivial requirement that need to be approved:<br \>
+<br>
+<ul>
+<li>Nothing for now</li>
+<ul>
