@@ -31,23 +31,41 @@ Related Artifacts |
 Notes | Ask about exact same title error.
 Open Issues |
 ***
-1. Add a Habit
-* title
-  * [1,20] char
-* reason
-  * [0,30] char
-* start date
-* schedule
-   * day of the week
+2             | View a Habit
+:-----------: | :----------------
+Use Case Name | ViewHabit
+Primary Actor | Participant
+Goal          | To view the details and (optionally) history of an already created Habit
+Trigger       | Participant clicks on a habit from the habits page (anywhere except add event button) or a valid link from a Habit Event on any feed.
+Precondition  | Participant wants to view one of their own or others' habits in detail.
+Postcondition | On success, participant is taken to a page with the desired information.
+Basic Flow    | <ol><li>App opens a page with the details:<ol><li>title</li><li>reason</li><li>start date in an easily readable format (ex: 13th Oct, 2017)</li><li>freqency in a series of 7 highlighed/not bubbles<ol><li>Bubbles are days of the week, (S)(M)(T)...</li><li>Some are colored to show that this habit is done on those days</li></ol></li><li>Rating, 5 stars are shown, greyed out as appropriate</li><li>Created by Me/[Participant name]</li></ol></li><li>Delete button</li><li>See history, clicking shows a filtered list if Habit Events with only this habit, by only this participant</li></ol>
+Exceptions    | <ol><li>Offline loading error, shows error message, and doesn't change the current page</li></ol>
+Qualities | While it is possible to view own Habits offline, viewing other Participants' habits from a preloaded feed while offline is not possible. 
+Constraints | Participant must be online to view Habits by other Participants. Participant cannot edit/delete Habit details by other Participants. It is impossible to load Habit history while offline unless own habit.
+Includes |
+Extends |
+Related Artifacts | EditHabit, DeleteHabit (These are only available when viewing a Habit)
+Notes |
+Open Issues |
 ***
-2. View a Habit
-* edit title, reason, schedule, start date
-* view stats + regularity
-* history (events)
-***
-3. Edit a Habit
-* edit title, reason, schedule, start date
-* view history (events)
+3             | Edit a Habit
+:-----------: | :----------------
+Use Case Name | EditHabit
+Primary Actor | Participant
+Goal          | To edit any valid detail of personal Habits
+Trigger       | Click on any detail as listed in ViewHabit
+Precondition  | Participant is viewing a Habit
+Postcondition | The Habit detail(s) are edited and shown on the habit view page.
+Basic Flow    | <ol><li>For title and reason, a text input field with OK and Cancel buttons pop in</li><li>For Calender and Frequency and rating, their customized input methods pop in</li><li>All of these have default values set as current values.</li></ol>
+Exceptions    | <ol><li>Title/Reason is empty error, if Participant removes erases these and clicks OK. There is an error message shown and Participant stays in the edit window until they input something or Cancel</li></ol>
+Qualities | All edits are saved iff the OK confirmation is clicked, Everything is synced when Participant is online. Title and reason have limited input lengths, as per AddHabit.
+Constraints | As stated in ViewHabit, cannot edit Habits of other Participants. Participant cannot edit the "Created by" and "Start date" details.
+Includes |
+Extends |
+Related Artifacts | ViewHabit
+Notes |
+Open Issues |
 ***
 4             | Delete a Habit
 :-----------: | :----------------
