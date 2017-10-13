@@ -104,15 +104,6 @@ Related Artifacts |
 Notes | 
 Open Issues |
 ***
-6. Add Habit Event to Habit
-* comment (op)
-   * [0,20] char
-* photo (op)
-   * size < 65536 bytes (admin)
-* location (op)
-   * is current only (?)
-* can do offline
-   * syncs when connected
 6             | Add Habit Event to Habit
 :-----------: | :----------------
 Use Case Name | AddHabitEvent
@@ -121,8 +112,8 @@ Goal          | To add a new Habit event for a habit.
 Trigger       | Participant clicks the add new Habit event option on any Habit.
 Precondition  | Participant has just performed a habit and wants to log it.
 Postcondition | Participant sees the Habit event on the feeds page.
-Basic Flow    | <ol><li>Participant sees a new page with optional details to add.</li><li>Participant can click the confirmation button and optionally:<li>Add a comment</li><li>Add a photo</li><li>Add current location</li></li><li>After confirmation, Participant is taken to their own feeds page. If cancelled, taken to the Habits page.</li></ol>
-Exceptions    | <ol><li>No GPS error<li>Participant will be asked to turn on location on their device, and is kept on the AddHabitEvent page until location is available or location option is unchecked, or AddHabitEvent is cancelled</li></li><li>Photo too big error<li>If photo is bigger than max size, Participant is asked if they want to resize it to meet constraints. If Yes, then photo is resized and added, else, photo cannot be added</li></li></ol>
+Basic Flow    | <ol><li>Participant sees a new page with optional details to add.</li><li>Participant can click the confirmation button and optionally:<ol><li>Add a comment</li><li>Add a photo</li><li>Add current location</li></ol></li><li>After confirmation, Participant is taken to their own feeds page. If cancelled, taken to the Habits page.</li></ol>
+Exceptions    | <ol><li>No GPS error<ol><li>Participant will be asked to turn on location on their device, and is kept on the AddHabitEvent page until location is available or location option is unchecked, or AddHabitEvent is cancelled</li></ol></li><li>Photo too big error<ol><li>If photo is bigger than max size, Participant is asked if they want to resize it to meet constraints. If Yes, then photo is resized and added, else, photo cannot be added</li></ol></li></ol>
 Qualities | Comment is limited and Participant cannot type in more than the constrained amount of characters. Location related to a google map location. Can do this offline, and the new event is synced once online.
 Constraints | Photo size is limited to 65536 bytes. Comment has a 20 character limit. Location needs GPS to be enabled to work.
 Includes |
@@ -130,10 +121,6 @@ Extends |
 Related Artifacts |
 Notes | Feature idea: sync location later?
 Open Issues |
-***
-7. View Habit event
-* edit comment, photo, location
-* view history (changes)
 ***
 7             | View Habit event
 :-----------: | :----------------
@@ -152,9 +139,6 @@ Extends |
 Related Artifacts |
 Notes | 
 Open Issues |
-***
-8. Delete Habit Event
-* removes all history(?)
 ***
 8             | Delete Habit Event
 :-----------: | :----------------
@@ -191,13 +175,6 @@ Extends |
 Related Artifacts |
 Notes | 
 Open Issues |
-***
-10. View Habit map
-* from filtered list (?)
-* recent
-* following / own close by
-   * 5 km
-   * highlight among others
 ***
 10            | View Habit map
 :-----------: | :----------------
@@ -264,7 +241,7 @@ Trigger       | Click on follows
 Precondition  | want to edit follows, or go follows' mainpage
 Postcondition | Follows edited(add or remove) and follows checked.
 Basic Flow    | <ol><li>Click Follows Button in MainPage</li><li>Goes to a new page that display lists of follows in several pages.</li><li>Participant add or remove follows</li><li>Participant can click follows' portait to go to their mainpage</li><li>Participant click on the pull down menu</li></ol>
-Exceptions    | <ol><li>TEST</li></ol>
+Exceptions    | 
 Qualities | 
 Constraints | 
 Includes |
