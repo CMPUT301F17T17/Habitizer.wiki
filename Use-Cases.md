@@ -45,6 +45,17 @@
    * is current only (?)
 * can do offline
    * syncs when connected
+
+6             | Add Habit Event to Habit
+:-----------: | :----------------
+Title         | Add Habit Event to Habit
+Primary Actor | User
+Goal          | To add a new Habit event to a habit.
+Trigger       | User clicks the add new Habit event option.
+Precondition  | Optionally, user has some thoughts about the habit and has a photo related to it, also, user may has specific location for it.
+Postcondition | User has his Habit event related to his Habit probably with some comments, photos.
+Basic Flow    | <ol><li>User choose a Habit.</li><li>Choose add a new Habit event option to open a new screen.</li><li>Add a new Habit event optionally add comments, photos and a location.</li><li>User click "Post" button to save the new Habit event.</li><li>Automatically return to the view screen of the new Habit event</ol>
+Exceptions    | 
 ***
 7. View Habit event
 * edit comment, photo, location
