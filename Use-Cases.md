@@ -75,9 +75,9 @@ Goal          | To Delete a Habit
 Trigger       | Choose a Habit and click "Delete" button to delete the Habit in Habit page.
 Precondition  | Participant has Habits in Habit page and he wants to delete one or some of them.
 Postcondition | Habit page updated and one or some of the Habits are removed.
-Basic Flow    | <ol><li>Participant goes to his Habit page.</li><li>Choose one of his Habit in Habit page.</li><li>Click "Delete" button if he wants to delete it.</li><li>Participant can choose another Habit to delete if he wants.</li><li>Click "Save" button to save changes after finishing edit.</li></ol>
+Basic Flow    | <ol><li>Participant goes to his Habit page.</li><li>Choose one of his Habit in Habit page.</li><li>Click "Delete" button if he wants to delete it.</li><li>Participant can choose another Habit to delete if he wants.</li></ol>
 Exceptions    | 
-Qualities | 
+Qualities | Once Delete is clicked, the Habit will be removed, Everything is synced when Participant is online.
 Constraints | 
 Includes |
 Extends |
@@ -95,8 +95,8 @@ Trigger       | Participant clicks "My Schedule" button to go to the schedule pa
 Precondition  | Participant wants to check or edit his schedule.
 Postcondition | Participant see the information of the schedule and update to the new version if he edited it.
 Basic Flow    | <ol><li>Participant wants to see his schedule page or he wants to edit it.</li><li>Go to schedule page by clicking the button.</li><li>See the schedule information and edit it if participant wants by Clicking "Edit" button.</li><li>Participant needs to click "Save" button if he edited anything to update.</ol>
-Exceptions    | 
-Qualities | 
+Exceptions    |  
+Qualities | All edits are saved iff the Save confirmation is clicked, Everything is synced when Participant is online.
 Constraints | 
 Includes |
 Extends |
