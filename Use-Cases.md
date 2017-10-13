@@ -59,7 +59,7 @@ Exceptions    |
 
 6             | Add Habit Event to Habit
 :-----------: | :----------------
-Title         | Add Habit Event to Habit
+Use Case Name | Add Habit Event to Habit
 Primary Actor | Participant
 Goal          | To add a new Habit event to a habit.
 Trigger       | User clicks the add new Habit event option.
@@ -74,7 +74,7 @@ Exceptions    |
 ***
 7             | View Habit event
 :-----------: | :----------------
-Title         | View Habit event
+Use Case Name | View Habit event
 Primary Actor | Participant
 Goal          | Participant can view more details and able to edit Habit event.
 Trigger       | Participant choose a Habit event from Habit.
@@ -88,7 +88,7 @@ Exceptions    |
 ***
 8             | Delete Habit Event
 :-----------: | :----------------
-Title         | Delete Habit Event
+Use Case Name | Delete Habit Event
 Primary Actor | Participant
 Goal          | Participant can delete the history of Habit event.
 Trigger       | Able to delete history of Habit event by clicking "Delete".
@@ -99,7 +99,7 @@ Exceptions    |
 ***
 9             | View profile
 :-----------: | :----------------
-Title         | View profile
+Use Case Name | View profile
 Primary Actor | Participant
 Goal          | Participant can edit their profile including personal and security information.
 Trigger       | Able to edit own profile by clicking "edit" button in profile page.
@@ -117,7 +117,7 @@ Exceptions    |
 ***
 11            | Follow participant
 :-----------: | :----------------
-Title         | Follow participant
+Use Case Name | Follow participant
 Primary Actor | Participant
 Goal          | Allow participant requests to follow other participants.
 Trigger       | Allow participant follow other participants.
@@ -129,7 +129,7 @@ Exceptions    |
 ***
 12            | Accept follow request
 :-----------: | :----------------
-Title         | Accept follow request
+Use Case Name | Accept follow request
 Primary Actor | Participant
 Goal          | Allow participant agree or disagree a follow request
 Trigger       | Click on Approve or Reject in notification.
