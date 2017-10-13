@@ -60,12 +60,12 @@ Exceptions    |
 6             | Add Habit Event to Habit
 :-----------: | :----------------
 Title         | Add Habit Event to Habit
-Primary Actor | User
+Primary Actor | Participant
 Goal          | To add a new Habit event to a habit.
 Trigger       | User clicks the add new Habit event option.
 Precondition  | Optionally, user has some thoughts about the habit and has a photo related to it, also, user may has specific location for it.
-Postcondition | User has his Habit event related to his Habit probably with some comments, photos.
-Basic Flow    | <ol><li>User choose a Habit.</li><li>Choose add a new Habit event option to open a new screen.</li><li>Add a new Habit event optionally add comments within 20 characters, photos and a location.</li><li>User click "Post" button to save the new Habit event.</li><li>Automatically return to the view screen of the new Habit event</ol>
+Postcondition | Participant has his Habit event related to his Habit probably with some comments, photos.
+Basic Flow    | <ol><li>Participant choose a Habit.</li><li>Choose add a new Habit event option to open a new screen.</li><li>Add a new Habit event optionally add comments within 20 characters, photos and a location.</li><li>Participant click "Post" button to save the new Habit event.</li><li>Automatically return to the view screen of the new Habit event</ol>
 Exceptions    | 
 ***
 7. View Habit event
@@ -75,12 +75,12 @@ Exceptions    |
 7             | View Habit event
 :-----------: | :----------------
 Title         | View Habit event
-Primary Actor | User
-Goal          | User can view more details and able to edit Habit event.
-Trigger       | User choose a Habit event from Habit.
-Precondition  | User logs in and know what Habit event they want to see, and there should have a Habit event.
+Primary Actor | Participant
+Goal          | Participant can view more details and able to edit Habit event.
+Trigger       | Participant choose a Habit event from Habit.
+Precondition  | Participant logs in and know what Habit event they want to see, and there should have a Habit event.
 Postcondition | The detail of the Habit event is displayed, and user can edit and delete own Habit event.
-Basic Flow    | <ol><li>User choose a Habit event to view.</li><li>Go to a Habit event page and see all details of the Habit event including history.</li><li>The comment, photo and location can be edit if the Habit is created by the user.</ol>
+Basic Flow    | <ol><li>Participant choose a Habit event to view.</li><li>Go to a Habit event page and see all details of the Habit event including history.</li><li>The comment, photo and location can be edit if the Habit is created by the user.</ol>
 Exceptions    | 
 ***
 8. Delete Habit Event
@@ -89,23 +89,23 @@ Exceptions    |
 8             | Delete Habit Event
 :-----------: | :----------------
 Title         | Delete Habit Event
-Primary Actor | User
-Goal          | User can delete the history of Habit event.
+Primary Actor | Participant
+Goal          | Participant can delete the history of Habit event.
 Trigger       | Able to delete history of Habit event by clicking "Delete".
-Precondition  | User logs in and want to delete his history of Habit event.
+Precondition  | Participant logs in and want to delete his history of Habit event.
 Postcondition | All history of Habit event deleted.
-Basic Flow    | <ol><li>User choose to delete all history of Habit event.</li><li>Go to a Habit event page.</li><li>Go to editing screen by clicking "Edit" button</li><li>Then click "Delete history" to delete all history of that Habit event.</li><li>Return to the viewing page of that Habit event</li></ol>
+Basic Flow    | <ol><li>Participant choose to delete all history of Habit event.</li><li>Go to a Habit event page.</li><li>Go to editing screen by clicking "Edit" button</li><li>Then click "Delete history" to delete all history of that Habit event.</li><li>Return to the viewing page of that Habit event</li></ol>
 Exceptions    | 
 ***
 9             | View profile
 :-----------: | :----------------
 Title         | View profile
-Primary Actor | User
-Goal          | User can edit their profile including personal and security information.
+Primary Actor | Participant
+Goal          | Participant can edit their profile including personal and security information.
 Trigger       | Able to edit own profile by clicking "edit" button in profile page.
-Precondition  | User logs in and want to edit his profile.
-Postcondition | The profile have been edited and saved, then the user back to profile page automatically after clicking "Save" button.
-Basic Flow    | <ol><li>User choose to update his profile.</li><li>Decide which information he wants to edit between personal information including name, portrait, signature, birthday, and gender which is not hidden,and the security information including password and security question which is hidden from everyone except the user himself.</li><li>Click "Edit" button to be able editing the information in profile.</li><li>The user choose to confirm his changes after editing by clicking "Save" button.</li><li>User return to the viewing screen of the profile page.</li></ol>
+Precondition  | Participant logs in and want to edit his profile.
+Postcondition | The profile have been edited and saved, then the Participant back to profile page automatically after clicking "Save" button.
+Basic Flow    | <ol><li>Participant choose to update his profile.</li><li>Decide which information he wants to edit between personal information including name, portrait, signature, birthday, and gender which is not hidden,and the security information including password and security question which is hidden from everyone except the user himself.</li><li>Click "Edit" button to be able editing the information in profile.</li><li>The participant chooses to confirm his changes after editing by clicking "Save" button.</li><li>Participant return to the viewing screen of the profile page.</li></ol>
 Exceptions    | 
 ***
 10. View Habit map
@@ -118,7 +118,7 @@ Exceptions    |
 11            | Follow participant
 :-----------: | :----------------
 Title         | Follow participant
-Primary Actor | User
+Primary Actor | Participant
 Goal          | Allow participant requests to follow other participants.
 Trigger       | Allow participant follow other participants.
 Precondition  | participant logs in and know the user name of other participants that he wants to follow.
@@ -130,7 +130,7 @@ Exceptions    |
 12            | Accept follow request
 :-----------: | :----------------
 Title         | Accept follow request
-Primary Actor | User
+Primary Actor | Participant
 Goal          | Allow participant agree or disagree a follow request
 Trigger       | Click on Approve or Reject in notification.
 Precondition  | participant logs in and receives follow request notification.
@@ -142,11 +142,11 @@ Exceptions    |
 13            | View follows
 :-----------: | :----------------
 Title         | View follows
-Primary Actor | User
+Primary Actor | Participant
 Goal          | Edit follows
 Trigger       | Click on follows
 Precondition  | want to edit follows, or go follows' mainpage
 Postcondition | Follows edited(add or remove) and follows checked.
-Basic Flow    | <ol><li>Click Follows Button in MainPage</li><li>Goes to a new page that display lists of follows in several pages.</li><li>User add or remove follows</li><li>User can click follows' portait to go to their mainpage</li><li>User click on the pull down menu</li></ol>
+Basic Flow    | <ol><li>Click Follows Button in MainPage</li><li>Goes to a new page that display lists of follows in several pages.</li><li>Participant add or remove follows</li><li>Participant can click follows' portait to go to their mainpage</li><li>Participant click on the pull down menu</li></ol>
 Exceptions    | <ol><li>TEST</li></ol>
 
