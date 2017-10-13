@@ -193,7 +193,7 @@ Related Artifacts |Edit profile
 Notes | 
 Open Issues |
 ***
-9             | Edit profile
+10            | Edit profile
 :-----------: | :----------------
 Use Case Name | Edit profile
 Primary Actor | Participant
@@ -211,14 +211,14 @@ Related Artifacts |View Profile
 Notes | 
 Open Issues |
 ***
-10. View Habit map
+11. View Habit map
 * from filtered list (?)
 * recent
 * following / own close by
    * 5 km
    * highlight among others
 ***
-10            | View Habit map
+11           | View Habit map
 :-----------: | :----------------
 Use Case Name | View Habit map
 Primary Actor | Participant
@@ -236,7 +236,7 @@ Related Artifacts |
 Notes | 
 Open Issues |
 ***
-11            | Follow participant
+12            | Follow participant
 :-----------: | :----------------
 Use Case Name | Follow participant
 Primary Actor | Participant
@@ -255,7 +255,7 @@ Notes |
 Open Issues |
 
 ***
-12            | Accept follow request
+13            | Accept follow request
 :-----------: | :----------------
 Use Case Name | Accept follow request
 Primary Actor | Participant
@@ -274,7 +274,7 @@ Notes |
 Open Issues |
 
 ***
-13            | View follows
+14            | View follows
 :-----------: | :----------------
 Title         | View follows
 Primary Actor | Participant
