@@ -34,4 +34,4 @@ SSMAD pulls out his phone, downloads and runs the Habitizer app. He is taken to 
 16. A map overtakes the screen and SSMAD immediately notices the picture of Sadman's hand on the map, indicating where Sadman is.      
 
 [[https://github.com/CMPUT301F17T17/Habitizer/blob/master/doc/CMPUT%20301%20Storyboard.png | alt = StoryboardIMG]]
-(Save the image and open it up with a program that can zoom) 
+(Save the image and open it up so you can zoom) 
