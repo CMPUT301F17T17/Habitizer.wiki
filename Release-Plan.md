@@ -12,12 +12,13 @@ The following user stories and user cases should be achieved for project part 4:
 <li><strong>Use Case 2</strong> - View a Habit</li>
 <li><strong>Use Case 3</strong> - Edit a Habit</li>
 <li><strong>Use Case 4</strong> - Delete a Habit</li>
-<li><strong>Use Case 5</strong> - View daily habit schedule</li>
+<li><strong>Use Case 5</strong> - View Feed</li>
 <li>Habit events pop-up notification</li>
 <li><strong>Use Case 6</strong> - Add Habit Event to Habit</li>
 <li><strong>Use Case 7</strong> - View Habit Event to Habit</li>
-<li><strong>Use Case 8</strong> - View Habit Event to Habit</li>
+<li><strong>Use Case 8</strong> - Delete Habit Event</li>
 <li><strong>Use Case 9</strong> - View profile</li>
+<li><strong>Use Case 10</strong> - Edit profile</li>
 </ul>
 <hr>
 <h1>Final Prototype</h1> 
@@ -27,12 +28,12 @@ The following user stories and user cases need to be done for project part 5:<br
 <br>
 <ul>
 <li>A Social page contains Following, Followers, Requests and Sent Requests buttons link to different Use Cases 
-<li><strong>Use Case 13</strong> - View Follows</li>
+<li><strong>Use Case 14</strong> - View Follows</li>
 <li>Search other Participant by keywords such as username and habits</li>
-<li><strong>Use Case 11</strong> - Follow Participant</li>
-<li><strong>Use Case 12</strong> - Accept Follow Request</li>
-<li>A Feed page contains a list of participants who is nearby and a view map button to trigger Use Case 10</li>
-<li><strong>Use Case 10</strong> - View Habit map</li>
+<li><strong>Use Case 12</strong> - Follow Participant</li>
+<li><strong>Use Case 13</strong> - Handle Follow Request</li>
+<li>A Feed page contains a list of participants who is nearby and a view map button to trigger Use Case 11</li>
+<li><strong>Use Case 11</strong> - View Habit map</li>
 </ul>
 <hr>
 <h2>"Wow" Factor</h2>
