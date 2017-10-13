@@ -53,11 +53,6 @@
 8. Delete Habit Event
 * removes all history(?)
 ***
-9. View profile
-* edit profile general information(?)
-   * Name, portrait, signature, birthday, gender
-* account security information(?)
-   * password, security question
 9             | View profile
 :-----------: | :----------------
 Title         | View profile
@@ -66,7 +61,7 @@ Goal          | User can edit their profile including personal and security info
 Trigger       | Able to editing own profile by clicking "edit" button in profile page.
 Precondition  | User logs in and want to edit his profile.
 Postcondition | The profile have been edited and saved, then the user back to profile page automatically after clicking "Save" button.
-Basic Flow    | <ol><li>User choose to update his profile.</li><li>Decide which information he wants to edit between personal information which is not hidden,and the security information which is hidden from everyone except the user himself.</li><li>Click "Edit" button to be able editing the information in profile.</li><li>The user choose to confirm his changes after editing by clicking "Save" button.</li><li>User return to the viewing screen of the profile page.</li></ol>
+Basic Flow    | <ol><li>User choose to update his profile.</li><li>Decide which information he wants to edit between personal information including Name, portrait, signature, birthday, and gender which is not hidden,and the security information including password and security question which is hidden from everyone except the user himself.</li><li>Click "Edit" button to be able editing the information in profile.</li><li>The user choose to confirm his changes after editing by clicking "Save" button.</li><li>User return to the viewing screen of the profile page.</li></ol>
 Exceptions    | 
 ***
 10. View Habit map
