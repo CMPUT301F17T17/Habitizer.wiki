@@ -45,7 +45,16 @@ Exceptions    |
 4. Delete a Habit
 * removes all history (?)
 ***
-5. View daily habit schedule
+5             | View daily habit schedule
+:-----------: | :----------------
+Use Case Name | View daily habit schedule
+Primary Actor | Participant
+Goal          | To see the daily habit schedule
+Trigger       | Participant clicks "My Schedule" button to go to the schedule page.
+Precondition  | Participant wants to check or edit his schedule.
+Postcondition | Participant see the information of the schedule and update to the new version if he edited it.
+Basic Flow    | <ol><li>Participant wants to see his schedule page or he wants to edit it.</li><li>Go to schedule page by clicking the button.</li><li>See the schedule information and edit it if participant wants by Clicking "Edit" button.</li><li>Participant needs to click "Save" button if he edited anything to update.</ol>
+Exceptions    | 
 ***
 6. Add Habit Event to Habit
 * comment (op)
@@ -62,8 +71,8 @@ Exceptions    |
 Use Case Name | Add Habit Event to Habit
 Primary Actor | Participant
 Goal          | To add a new Habit event to a habit.
-Trigger       | User clicks the add new Habit event option.
-Precondition  | Optionally, user has some thoughts about the habit and has a photo related to it, also, user may has specific location for it.
+Trigger       | Participant clicks the add new Habit event option.
+Precondition  | Optionally, Participant has some thoughts about the habit and has a photo related to it, also, participant may has specific location for it.
 Postcondition | Participant has his Habit event related to his Habit probably with some comments, photos.
 Basic Flow    | <ol><li>Participant choose a Habit.</li><li>Choose add a new Habit event option to open a new screen.</li><li>Add a new Habit event optionally add comments within 20 characters, photos and a location.</li><li>Participant click "Post" button to save the new Habit event.</li><li>Automatically return to the view screen of the new Habit event</ol>
 Exceptions    | 
