@@ -49,8 +49,6 @@ Open Issues |
 * edit title, reason, schedule, start date
 * view history (events)
 ***
-4. Delete a Habit
-* removes all history (?)
 4             | Delete a Habit
 :-----------: | :----------------
 Use Case Name | Delete a Habit
