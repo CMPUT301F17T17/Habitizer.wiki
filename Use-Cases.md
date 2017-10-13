@@ -145,7 +145,7 @@ Trigger       | Participant choose a Habit event from Habit.
 Precondition  | Participant logs in and know what Habit event they want to see, and there should have a Habit event.
 Postcondition | The detail of the Habit event is displayed, and user can edit and delete own Habit event.
 Basic Flow    | <ol><li>Participant choose a Habit event to view.</li><li>Go to a Habit event page and see all details of the Habit event including history.</li><li>The comment, photo and location can be edit if the Habit is created by the user.</ol>
-Exceptions    | <ol><li>Title/Reason is empty error, if Participant removes erases these and clicks Save. There is an error message shown and Participant stays in the edit window until they input something or Cancel</li></ol>
+Exceptions    | <ol><li>Comment exceeds the input length limit</li><li>The photo size exceeds the limit.</li></ol>
 Qualities | All edits are saved iff the Save confirmation is clicked, Everything is synced when Participant is online. 
 Constraints | Cannot edit Habit event of other participants' Habit event.
 Includes |
@@ -168,7 +168,7 @@ Postcondition | All history of Habit event deleted.
 Basic Flow    | <ol><li>Participant choose to delete all history of Habit event.</li><li>Go to a Habit event page.</li><li>Go to editing screen by clicking "Edit" button</li><li>Then click "Delete history" to delete all history of that Habit event.</li><li>Return to the viewing page of that Habit event</li></ol>
 Exceptions    | 
 Qualities | 
-Constraints | 
+Constraints | Cannot delete Habit event of other participants' Habit event.
 Includes |
 Extends |
 Related Artifacts |
