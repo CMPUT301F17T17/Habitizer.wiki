@@ -113,6 +113,7 @@ Open Issues |
    * is current only (?)
 * can do offline
    * syncs when connected
+***
 6             | Add Habit Event to Habit
 :-----------: | :----------------
 Use Case Name | AddHabitEvent
