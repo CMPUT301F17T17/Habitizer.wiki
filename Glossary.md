@@ -1,5 +1,8 @@
 **Habitizer** is the title of our app. It is an Android application made for CMPUT 301 that allows its users to track and share their habits with other users of the app.
 
+***
+
+
 **Participant:** Person currently using the app, may create and manage habits as well as see habits created by other participants within a certain distance.
 
 
