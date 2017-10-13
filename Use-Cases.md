@@ -51,6 +51,24 @@ Open Issues |
 ***
 4. Delete a Habit
 * removes all history (?)
+4             | Delete a Habit
+:-----------: | :----------------
+Use Case Name | Delete a Habit
+Primary Actor | Participant
+Goal          | To Delete a Habit
+Trigger       | Choose a Habit and click "Delete" button to delete the Habit in Habit page.
+Precondition  | Participant has Habits in Habit page and he wants to delete one or some of them.
+Postcondition | Habit page updated and one or some of the Habits are removed.
+Basic Flow    | <ol><li>Participant goes to his Habit page.</li><li>Choose one of his Habit in Habit page.</li><li>Click "Delete" button if he wants to delete it.</li><li>Participant can choose another Habit to delete if he wants.</li><li>Click "Save" button to save changes after finishing edit.</li></ol>
+Exceptions    | 
+Qualities | 
+Constraints | 
+Includes |
+Extends |
+Related Artifacts |
+Notes | 
+Open Issues |
+
 ***
 5             | View daily habit schedule
 :-----------: | :----------------
