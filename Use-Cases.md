@@ -123,8 +123,8 @@ Trigger       | Participant clicks the add new Habit event option.
 Precondition  | Optionally, Participant has some thoughts about the habit and has a photo related to it, also, participant may has specific location for it.
 Postcondition | Participant has his Habit event related to his Habit probably with some comments, photos.
 Basic Flow    | <ol><li>Participant choose a Habit.</li><li>Choose add a new Habit event option to open a new screen.</li><li>Add a new Habit event optionally add comments within 20 characters, photos and a location.</li><li>Participant click "Post" button to save the new Habit event.</li><li>Automatically return to the view screen of the new Habit event</ol>
-Exceptions    | 
-Qualities | 
+Exceptions    | <ol><li>Title/Reason is empty error, if Participant removes erases these and clicks OK. There is an error message shown and Participant stays in the edit window until they input something or Cancel</li></ol>
+Qualities | All edits are saved iff the Save confirmation is clicked, Everything is synced when Participant is online. comment has limit input length, and photo has limit size.
 Constraints | 
 Includes |
 Extends |
