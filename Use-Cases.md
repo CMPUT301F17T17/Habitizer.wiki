@@ -6,7 +6,7 @@
 6. Add Habit Event to Habit
 7. View Habit Event
 8. Delete Habit Event
-9. View profile
+9. See profile
 10. Edit Profile
 11. View Habit map
 12. Follow participant
@@ -106,16 +106,6 @@ Related Artifacts |
 Notes | 
 Open Issues |
 ***
-6. Add Habit Event to Habit
-* comment (op)
-   * [0,20] char
-* photo (op)
-   * size < 65536 bytes (admin)
-* location (op)
-   * is current only (?)
-* can do offline
-   * syncs when connected
-***
 6             | Add Habit Event to Habit
 :-----------: | :----------------
 Use Case Name | AddHabitEvent
@@ -133,10 +123,6 @@ Extends |
 Related Artifacts |
 Notes | Feature idea: sync location later?
 Open Issues |
-***
-7. View Habit event
-* edit comment, photo, location
-* view history (changes)
 ***
 7             | View Habit event
 :-----------: | :----------------
@@ -156,9 +142,6 @@ Related Artifacts |
 Notes | 
 Open Issues |
 ***
-8. Delete Habit Event
-* removes all history(?)
-***
 8             | Delete Habit Event
 :-----------: | :----------------
 Use Case Name | DeleteHabitEvent
@@ -177,21 +160,21 @@ Related Artifacts |
 Notes | 
 Open Issues |
 ***
-9             | View profile
+9             | See profile
 :-----------: | :----------------
-Use Case Name | ViewProfile
+Use Case Name | SeeProfile
 Primary Actor | Participant
 Goal          | Participant can see his and other participants' profile which including personal information.
 Trigger       | Clicking "Profile" to go to the profile page.
 Precondition  | Participant logs in and want to see profile.
 Postcondition | Participant see the details of profile.
-Basic Flow    | <ol><li>Participant choose to see his profile or someone's profile.</li><li>Participant go to his or someone's mainpage and click "Profile" to go to profile page</li><li>The participant will see several information in the profile page including name, portrait, signature, birthday, and gender</li></ol>
+Basic Flow    | <ol><li>Participant choose to see his profile or someone's profile.</li><li>Participant go to his or someone's mainpage and click "Profile" to go to profile page</li><li>The participant will see several information in the profile page including name, portrait, signature, birthday, and gender</li><li>For other participants, participant will see a dynamic follow status, and following status button</li></ol>
 Exceptions    | 
 Qualities | 
 Constraints | Participant must be online to view Profile by other Participants. Participant cannot edit/delete Profile details by other Participants. It is impossible to load profile history while offline unless own profile.
 Includes |
 Extends |
-Related Artifacts |Edit profile
+Related Artifacts |EditProfile, FollowParticipant
 Notes | 
 Open Issues |
 ***
