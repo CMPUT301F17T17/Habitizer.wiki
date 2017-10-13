@@ -27,8 +27,8 @@
 **Trigger (Use Case):** The actions that a participant must take in order to activate a use case
 
 
-Precondition (Use Case): Conditions that must be true in addition to the trigger for a use case to be activated
+**Precondition (Use Case):** Conditions that must be true in addition to the trigger for a use case to be activated
 
 
-Postcondition (Use Case): The changes directly made to the user/participants interface after the running of a Use Case
+**Postcondition (Use Case):** The changes directly made to the user/participants interface after the running of a Use Case
 
