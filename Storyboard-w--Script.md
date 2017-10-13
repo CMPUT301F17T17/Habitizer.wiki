@@ -1,5 +1,11 @@
 Here we'll have a simple timeline of a participant using the app to create a habit/habit event, find a friend, follow them, and see where they are on the map. 
 
+**STORYBOARD**
+[[https://github.com/CMPUT301F17T17/Habitizer/blob/master/doc/CMPUT%20301%20Storyboard.pdf| alt = StoryboardIMG]]
+
+(Zoom in after opening) 
+
+
 **SCRIPT**
 
 1. SSMAD has decided he feels out of shape and he decides to start doing push-ups regularly. His friend Sadman suggests to him to download Habitizer so that he can hold himself accountable in keeping up with this exercise.
@@ -32,8 +38,3 @@ SSMAD pulls out his phone, downloads and runs the Habitizer app. He is taken to 
 15. Now that SSMAD is following someone, he decides to go back to the Feed Tab. Here he sees a habit made by Sadman that has a picture of his hand uploaded. SSMAD notices there was a map at the bottom of the Feed Tab and he clicks on it. 
 
 16. A map overtakes the screen and SSMAD immediately notices the picture of Sadman's hand on the map, indicating where Sadman is.      
-
-
-[[https://github.com/CMPUT301F17T17/Habitizer/blob/master/doc/CMPUT%20301%20Storyboard.pdf| alt = StoryboardIMG]]
-
-(Zoom in) 
