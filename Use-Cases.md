@@ -131,12 +131,23 @@ Exceptions    |
    * 5 km
    * highlight among others
 ***
+10            | View Habit map
+:-----------: | :----------------
+Use Case Name | View Habit map
+Primary Actor | Participant
+Goal          | View other participants that recently logged in within 5km in the map.
+Trigger       | Clicking "Habit Map" to see other participants.
+Precondition  | participant logs in and APP gets his location, participant want to see if anyone nearby.
+Postcondition | A list of participants highlighted in the map.
+Basic Flow    | <ol><li>APP gets location of the participant.</li><li>Participant fills the filtered list.</li><li>Other participants who satisfied the filtered list within 5km are highlighted in the map</li></ol>
+Exceptions    | 
+***
 11            | Follow participant
 :-----------: | :----------------
 Use Case Name | Follow participant
 Primary Actor | Participant
 Goal          | Allow participant requests to follow other participants.
-Trigger       | Allow participant follow other participants.
+Trigger       | Allow participant follow other participants by clicking "Follow".
 Precondition  | participant logs in and know the user name of other participants that he wants to follow.
 Postcondition | A request send to receiving participant, and the receiving participant has ability to approve or reject.
 Basic Flow    | <ol><li>Requesting participant enter the username of receiving participant.</li><li>Click receiving participant's portrait and go to his mainpage that habit and habit event are hidden.</li><li>Click the "Follow" button.</li><li>The APP send request to receiving participant.</li></ol>
