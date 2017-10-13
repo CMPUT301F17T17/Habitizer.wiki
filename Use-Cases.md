@@ -13,6 +13,17 @@
 13. View follows
 
 ***
+1             | Add a Habit
+:-----------: | :----------------
+Use Case Name | AddHabit
+Primary Actor | Participant
+Goal          | To create a new Habit.
+Trigger       | User clicks the add new Habit option (plus button on Habits page).
+Precondition  | Participant as a new habit in mind to track.
+Postcondition | On success, participant sees the a new Habit on the Habits page.
+Basic Flow    | <ol><li>Add New Habit page pops in.</li><li>Type out a Habit title and reason.</li><li>Click start date dropdown to add a date with the calender widget</li><li>Click freqeuncy dropdown to select 1 or more days of the week from a pop up</li><li>Optionally choose an importance rating by clicking on the stars</li>Click ADD button to create the Habit<li>Participant is taken back to the Habits page</ol>
+Exceptions    | 
+***
 1. Add a Habit
 * title
   * [1,20] char
@@ -137,5 +148,5 @@ Trigger       | Click on follows
 Precondition  | want to edit follows, or go follows' mainpage
 Postcondition | Follows edited(add or remove) and follows checked.
 Basic Flow    | <ol><li>Click Follows Button in MainPage</li><li>Goes to a new page that display lists of follows in several pages.</li><li>User add or remove follows</li><li>User can click follows' portait to go to their mainpage</li><li>User click on the pull down menu</li></ol>
-Exceptions    | 
+Exceptions    | <ol><li>TEST</li></ol>
 
