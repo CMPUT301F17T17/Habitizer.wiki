@@ -78,6 +78,13 @@ Precondition  | Participant wants to check or edit his schedule.
 Postcondition | Participant see the information of the schedule and update to the new version if he edited it.
 Basic Flow    | <ol><li>Participant wants to see his schedule page or he wants to edit it.</li><li>Go to schedule page by clicking the button.</li><li>See the schedule information and edit it if participant wants by Clicking "Edit" button.</li><li>Participant needs to click "Save" button if he edited anything to update.</ol>
 Exceptions    | 
+Qualities | 
+Constraints | 
+Includes |
+Extends |
+Related Artifacts |
+Notes | 
+Open Issues |
 ***
 6. Add Habit Event to Habit
 * comment (op)
@@ -99,6 +106,13 @@ Precondition  | Optionally, Participant has some thoughts about the habit and ha
 Postcondition | Participant has his Habit event related to his Habit probably with some comments, photos.
 Basic Flow    | <ol><li>Participant choose a Habit.</li><li>Choose add a new Habit event option to open a new screen.</li><li>Add a new Habit event optionally add comments within 20 characters, photos and a location.</li><li>Participant click "Post" button to save the new Habit event.</li><li>Automatically return to the view screen of the new Habit event</ol>
 Exceptions    | 
+Qualities | 
+Constraints | 
+Includes |
+Extends |
+Related Artifacts |
+Notes | 
+Open Issues |
 ***
 7. View Habit event
 * edit comment, photo, location
@@ -114,6 +128,13 @@ Precondition  | Participant logs in and know what Habit event they want to see, 
 Postcondition | The detail of the Habit event is displayed, and user can edit and delete own Habit event.
 Basic Flow    | <ol><li>Participant choose a Habit event to view.</li><li>Go to a Habit event page and see all details of the Habit event including history.</li><li>The comment, photo and location can be edit if the Habit is created by the user.</ol>
 Exceptions    | 
+Qualities | 
+Constraints | 
+Includes |
+Extends |
+Related Artifacts |
+Notes | 
+Open Issues |
 ***
 8. Delete Habit Event
 * removes all history(?)
@@ -128,6 +149,13 @@ Precondition  | Participant logs in and want to delete his history of Habit even
 Postcondition | All history of Habit event deleted.
 Basic Flow    | <ol><li>Participant choose to delete all history of Habit event.</li><li>Go to a Habit event page.</li><li>Go to editing screen by clicking "Edit" button</li><li>Then click "Delete history" to delete all history of that Habit event.</li><li>Return to the viewing page of that Habit event</li></ol>
 Exceptions    | 
+Qualities | 
+Constraints | 
+Includes |
+Extends |
+Related Artifacts |
+Notes | 
+Open Issues |
 ***
 9             | View profile
 :-----------: | :----------------
@@ -139,6 +167,13 @@ Precondition  | Participant logs in and want to edit his profile.
 Postcondition | The profile have been edited and saved, then the Participant back to profile page automatically after clicking "Save" button.
 Basic Flow    | <ol><li>Participant choose to update his profile.</li><li>Decide which information he wants to edit between personal information including name, portrait, signature, birthday, and gender which is not hidden,and the security information including password and security question which is hidden from everyone except the user himself.</li><li>Click "Edit" button to be able editing the information in profile.</li><li>The participant chooses to confirm his changes after editing by clicking "Save" button.</li><li>Participant return to the viewing screen of the profile page.</li></ol>
 Exceptions    | 
+Qualities | 
+Constraints | 
+Includes |
+Extends |
+Related Artifacts |
+Notes | 
+Open Issues |
 ***
 10. View Habit map
 * from filtered list (?)
@@ -157,6 +192,13 @@ Precondition  | participant logs in and APP gets his location, participant want 
 Postcondition | A list of participants highlighted in the map.
 Basic Flow    | <ol><li>APP gets location of the participant.</li><li>Participant fills the filtered list.</li><li>Other participants who satisfied the filtered list within 5km are highlighted in the map</li></ol>
 Exceptions    | 
+Qualities | 
+Constraints | 
+Includes |
+Extends |
+Related Artifacts |
+Notes | 
+Open Issues |
 ***
 11            | Follow participant
 :-----------: | :----------------
@@ -168,6 +210,13 @@ Precondition  | participant logs in and know the user name of other participants
 Postcondition | A request send to receiving participant, and the receiving participant has ability to approve or reject.
 Basic Flow    | <ol><li>Requesting participant enter the username of receiving participant.</li><li>Click receiving participant's portrait and go to his mainpage that habit and habit event are hidden.</li><li>Click the "Follow" button.</li><li>The APP send request to receiving participant.</li></ol>
 Exceptions    | 
+Qualities | 
+Constraints | 
+Includes |
+Extends |
+Related Artifacts |
+Notes | 
+Open Issues |
 
 ***
 12            | Accept follow request
@@ -180,6 +229,13 @@ Precondition  | participant logs in and receives follow request notification.
 Postcondition | follow request approved or rejected, and requesting participant cannot see receiving participant's habit and habit event.
 Basic Flow    | <ol><li>A notification of follow request displayed.</li><li>Click "Approve" or "Reject" to agree or disagree the follow request.</li><li>If approved, the receiving participant will be added into requesting participant following list, and requesting participant will be added into receiving participant follower list.</li><li>If rejected, removes the request.</li><li>receiving participant's habit and habit event can be saw by requesting participant.</li></ol>
 Exceptions    | 
+Qualities | 
+Constraints | 
+Includes |
+Extends |
+Related Artifacts |
+Notes | 
+Open Issues |
 
 ***
 13            | View follows
@@ -192,4 +248,10 @@ Precondition  | want to edit follows, or go follows' mainpage
 Postcondition | Follows edited(add or remove) and follows checked.
 Basic Flow    | <ol><li>Click Follows Button in MainPage</li><li>Goes to a new page that display lists of follows in several pages.</li><li>Participant add or remove follows</li><li>Participant can click follows' portait to go to their mainpage</li><li>Participant click on the pull down menu</li></ol>
 Exceptions    | <ol><li>TEST</li></ol>
-
+Qualities | 
+Constraints | 
+Includes |
+Extends |
+Related Artifacts |
+Notes | 
+Open Issues |
