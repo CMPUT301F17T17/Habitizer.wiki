@@ -2,7 +2,7 @@
 2. View a Habit
 3. Edit a Habit
 4. Delete a Habit
-5. View daily habit schedule
+5. View Feed
 6. Add Habit Event to Habit
 7. View Habit Event
 8. Delete Habit Event
@@ -88,21 +88,21 @@ Notes | Can we delete all events after deleting habits but not selecting option 
 Open Issues |
 
 ***
-5             | View daily habit schedule
+5             | View Feed
 :-----------: | :----------------
-Use Case Name | View daily habit schedule
+Use Case Name | ViewFeed
 Primary Actor | Participant
-Goal          | To see the daily habit schedule
-Trigger       | Participant clicks "My Schedule" button to go to the schedule page.
-Precondition  | Participant wants to check or edit his schedule.
-Postcondition | Participant see the information of the schedule and update to the new version if he edited it.
-Basic Flow    | <ol><li>Participant wants to see his schedule page or he wants to edit it.</li><li>Go to schedule page by clicking the button.</li><li>See the schedule information and edit it if participant wants by Clicking "Edit" button.</li><li>Participant needs to click "Save" button if he edited anything to update.</ol>
+Goal          | To get the desired list of habit events
+Trigger       | Participant clicks "Feed" on top bar.
+Precondition  | Participant wants to see their own daily feed, the cumulative feed from self, and following Participants, or a custom filtered feed
+Postcondition | Participant sees the desired information
+Basic Flow    | <ol><li>On the feed page, participant can use the search bar to filter events by their Habit title or comments.</li><li>Participant can click on a habit corresponding to the event to filter by that habit.</li><li>Participant can also see the profile associated to the Event by clicking -> SeeProfile</li></li></ol>
 Exceptions    |  
-Qualities | All edits are saved iff the Save confirmation is clicked, Everything is synced when Participant is online.
-Constraints | 
+Qualities | Feed is synced for offline use when participant is online.
+Constraints | Cannot filter or see profile (except own) while offline.
 Includes |
 Extends |
-Related Artifacts |
+Related Artifacts | SeeProfile, ViewHabitEvent
 Notes | 
 Open Issues |
 ***
