@@ -69,20 +69,20 @@ Open Issues |
 ***
 4             | Delete a Habit
 :-----------: | :----------------
-Use Case Name | Delete a Habit
+Use Case Name | DeleteHabit
 Primary Actor | Participant
 Goal          | To Delete a Habit
-Trigger       | Choose a Habit and click "Delete" button to delete the Habit in Habit page.
-Precondition  | Participant has Habits in Habit page and he wants to delete one or some of them.
-Postcondition | Habit page updated and one or some of the Habits are removed.
-Basic Flow    | <ol><li>Participant goes to his Habit page.</li><li>Choose one of his Habit in Habit page.</li><li>Click "Delete" button if he wants to delete it.</li><li>Participant can choose another Habit to delete if he wants.</li></ol>
+Trigger       | View a Habit and click "Delete" button.
+Precondition  | Participant know what Habit to delete and is viewing it.
+Postcondition | On success, Habit page updated with that habit removed.
+Basic Flow    | <ol><li>Participant Sees a confirmation for deleting.</li><li>Confirmation has option for deleting all Habit Events generated from this Habit.</li><li>Participant can click OK to confirm or Cancel to go back to Habit view page.
 Exceptions    | 
 Qualities | Once Delete is clicked, the Habit will be removed, Everything is synced when Participant is online.
-Constraints | 
+Constraints | Cannot delete other participant habits (The button isn't there). If event's are also deleted, they are removed from offline memory, but synced only when online.
 Includes |
 Extends |
-Related Artifacts |
-Notes | 
+Related Artifacts | ViewHabit
+Notes | Can we delete all events after deleting habits but not selecting option to remove events? ex. Remove Stray Events?
 Open Issues |
 
 ***
