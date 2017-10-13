@@ -50,6 +50,17 @@
 * edit comment, photo, location
 * view history (changes)
 ***
+7             | View Habit event
+:-----------: | :----------------
+Title         | View Habit event
+Primary Actor | User
+Goal          | User can view more details and able to edit Habit event.
+Trigger       | User choose a Habit event from Habit.
+Precondition  | User logs in and know what Habit event they want to see, and there should have a Habit event.
+Postcondition | The detail of the Habit event is displayed, and user can edit and delete own Habit event.
+Basic Flow    | <ol><li>User choose a Habit event to view.</li><li>Go to a Habit event page and see all details of the Habit event including history.</li><li>The comment, photo and location can be edit if the Habit is created by the user.</ol>
+Exceptions    | 
+***
 8. Delete Habit Event
 * removes all history(?)
 ***
