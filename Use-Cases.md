@@ -185,10 +185,10 @@ Postcondition | Participant see the details of profile.
 Basic Flow    | <ol><li>Participant choose to see his profile or someone's profile.</li><li>Participant go to his or someone's mainpage and click "Profile" to go to profile page</li><li>The participant will see several information in the profile page including name, portrait, signature, birthday, and gender</li></ol>
 Exceptions    | 
 Qualities | 
-Constraints | 
+Constraints | Participant must be online to view Profile by other Participants. Participant cannot edit/delete Profile details by other Participants. It is impossible to load profile history while offline unless own profile.
 Includes |
 Extends |
-Related Artifacts |
+Related Artifacts |Edit profile
 Notes | 
 Open Issues |
 ***
@@ -203,10 +203,10 @@ Postcondition | Participant edit and save the new information of profile.
 Basic Flow    | <ol><li>Participant choose to edit his profile or someone's profile.</li><li>Participant go to his profile page and click "Edit" to go to edit page</li><li>The participant need to click "Save" button to save the changes.</li><li>Participant will automatically return to the viewing page of profile after clicking "Save".</ol>
 Exceptions    | <ol><li>If portrait is too big, send an error message</li><li>An error message will be shown in window if Participant does not choose a gender.</ol>
 Qualities | All edits are saved iff the Save confirmation is clicked, Everything is synced when Participant is online.
-Constraints | The amount of character for the name is limited, participant cannot exceed the constrained amount of characters. The size of picture for portrait is also limited.The amount of character for the signature is limited, participant cannot exceed the constrained amount of characters.Cannot edit profile of other participants'profile.
+Constraints | <ol><li>The amount of character for the name is limited, participant cannot exceed the constrained amount of characters.</li><li> The size of picture for portrait is also limited.</li><li>The amount of character for the signature is limited, participant cannot exceed the constrained amount of characters.</li><li>Cannot edit profile of other participants'profile.</li></ol>.
 Includes |
 Extends |
-Related Artifacts |
+Related Artifacts |View Profile
 Notes | 
 Open Issues |
 ***
