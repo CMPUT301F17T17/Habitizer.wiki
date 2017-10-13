@@ -1,30 +1,30 @@
-Habitizer is the title of our app. It is an Android application made for CMPUT 301 that allows its users to track and share their habits with other users of the app.
+**Habitizer** is the title of our app. It is an Android application made for CMPUT 301 that allows its users to track and share their habits with other users of the app.
 
-Participant: Person currently using the app, may create and manage habits as well as see habits created by other participants within a certain distance.
-
-
-User: People that the participant follows, has the same permissions as a participant
+**Participant:** Person currently using the app, may create and manage habits as well as see habits created by other participants within a certain distance.
 
 
-Field: Any text boxes or drop down menus that a participant can change or add input to, some mandatory and some optional
+**User:** People that the participant follows, has the same permissions as a participant
 
 
-Habit: A habit record created by a participant
+**Field:** Any text boxes or drop down menus that a participant can change or add input to, some mandatory and some optional
 
 
-Location: The current GPS location of the participant 
+**Habit:** A habit record created by a participant
 
 
-Use Case: List of actions taken by a participant to achieve a particular goal
+**Location:** The current GPS location of the participant 
 
 
-Participating Actor (Use Case): The people affected by the use case
+**Use Case:** List of actions taken by a participant to achieve a particular goal
 
 
-Goal (Use Case): The expected outcome and purpose of the actions in the use case
+**Participating Actor (Use Case):** The people affected by the use case
 
 
-Trigger (Use Case): The actions that a participant must take in order to activate a use case
+**Goal (Use Case):** The expected outcome and purpose of the actions in the use case
+
+
+**Trigger (Use Case):** The actions that a participant must take in order to activate a use case
 
 
 Precondition (Use Case): Conditions that must be true in addition to the trigger for a use case to be activated
