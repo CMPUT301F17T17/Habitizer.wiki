@@ -31,7 +31,7 @@ The following user stories and user cases need to be done for project part 5:<br
 <li>Search other Participant by keywords such as username and habits</li>
 <li><strong>Use Case 11</strong> - Follow Participant</li>
 <li><strong>Use Case 12</strong> - Accept Follow Request</li>
-<li>A Feed page contains a list of followers who are closed to User</li>
+<li>A Feed page contains a list of participants who is nearby and a view map button to trigger Use Case 10</li>
 <li><strong>Use Case 10</strong> - View Habit map</li>
 </ul>
 <hr>
