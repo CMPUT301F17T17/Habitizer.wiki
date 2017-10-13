@@ -7,10 +7,12 @@
 7. View Habit Event
 8. Delete Habit Event
 9. View profile
-10. View Habit map
-11. Follow participant
-12. Accept follow request
-13. View follows
+10. Edit Profile
+11. View Habit map
+12. Follow participant
+13. Handle follow request
+14. View follows
+15. Search Participant
 
 ***
 1             | Add a Habit
@@ -138,7 +140,7 @@ Open Issues |
 ***
 7             | View Habit event
 :-----------: | :----------------
-Use Case Name | View Habit event
+Use Case Name | ViewHabitEvent
 Primary Actor | Participant
 Goal          | Participant can view more details and able to edit Habit event.
 Trigger       | Participant choose a Habit event from Habit.
@@ -159,7 +161,7 @@ Open Issues |
 ***
 8             | Delete Habit Event
 :-----------: | :----------------
-Use Case Name | Delete Habit Event
+Use Case Name | DeleteHabitEvent
 Primary Actor | Participant
 Goal          | Participant can delete the history of Habit event.
 Trigger       | Able to delete history of Habit event by clicking "Delete".
@@ -177,7 +179,7 @@ Open Issues |
 ***
 9             | View profile
 :-----------: | :----------------
-Use Case Name | View profile
+Use Case Name | ViewProfile
 Primary Actor | Participant
 Goal          | Participant can see his and other participants' profile which including personal information.
 Trigger       | Clicking "Profile" to go to the profile page.
@@ -195,7 +197,7 @@ Open Issues |
 ***
 10            | Edit profile
 :-----------: | :----------------
-Use Case Name | Edit profile
+Use Case Name | EditProfile
 Primary Actor | Participant
 Goal          | Participant can edit his own profile which including personal information which including name, portrait, signature, birthday, and gender.
 Trigger       | Clicking "Edit" in profile page.
@@ -213,7 +215,7 @@ Open Issues |
 ***
 11            | View Habit map
 :-----------: | :----------------
-Use Case Name | View Habit map
+Use Case Name | ViewHabitMap
 Primary Actor | Participant
 Goal          | View habits by location.
 Trigger       | Clicking Habit Map pull up on the bottom of Feed page.
