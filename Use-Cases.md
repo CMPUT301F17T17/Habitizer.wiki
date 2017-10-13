@@ -104,6 +104,15 @@ Related Artifacts |
 Notes | 
 Open Issues |
 ***
+6. Add Habit Event to Habit
+* comment (op)
+   * [0,20] char
+* photo (op)
+   * size < 65536 bytes (admin)
+* location (op)
+   * is current only (?)
+* can do offline
+   * syncs when connected
 6             | Add Habit Event to Habit
 :-----------: | :----------------
 Use Case Name | AddHabitEvent
@@ -112,8 +121,8 @@ Goal          | To add a new Habit event for a habit.
 Trigger       | Participant clicks the add new Habit event option on any Habit.
 Precondition  | Participant has just performed a habit and wants to log it.
 Postcondition | Participant sees the Habit event on the feeds page.
-Basic Flow    | <ol><li>Participant sees a new page with optional details to add.</li><li>Participant can click the confirmation button and optionally:<ol><li>Add a comment</li><li>Add a photo</li><li>Add current location</li></ol></li><li>After confirmation, Participant is taken to their own feeds page. If cancelled, taken to the Habits page.</li></ol>
-Exceptions    | <ol><li>No GPS error<ol><li>Participant will be asked to turn on location on their device, and is kept on the AddHabitEvent page until location is available or location option is unchecked, or AddHabitEvent is cancelled</li></ol></li><li>Photo too big error<ol><li>If photo is bigger than max size, Participant is asked if they want to resize it to meet constraints. If Yes, then photo is resized and added, else, photo cannot be added</li></ol></li></ol>
+Basic Flow    | <ol><li>Participant sees a new page with optional details to add.</li><li>Participant can click the confirmation button and optionally:<li>Add a comment</li><li>Add a photo</li><li>Add current location</li></li><li>After confirmation, Participant is taken to their own feeds page. If cancelled, taken to the Habits page.</li></ol>
+Exceptions    | <ol><li>No GPS error<li>Participant will be asked to turn on location on their device, and is kept on the AddHabitEvent page until location is available or location option is unchecked, or AddHabitEvent is cancelled</li></li><li>Photo too big error<li>If photo is bigger than max size, Participant is asked if they want to resize it to meet constraints. If Yes, then photo is resized and added, else, photo cannot be added</li></li></ol>
 Qualities | Comment is limited and Participant cannot type in more than the constrained amount of characters. Location related to a google map location. Can do this offline, and the new event is synced once online.
 Constraints | Photo size is limited to 65536 bytes. Comment has a 20 character limit. Location needs GPS to be enabled to work.
 Includes |
@@ -121,6 +130,10 @@ Extends |
 Related Artifacts |
 Notes | Feature idea: sync location later?
 Open Issues |
+***
+7. View Habit event
+* edit comment, photo, location
+* view history (changes)
 ***
 7             | View Habit event
 :-----------: | :----------------
@@ -131,7 +144,7 @@ Trigger       | Participant choose a Habit event from Habit.
 Precondition  | Participant logs in and know what Habit event they want to see, and there should have a Habit event.
 Postcondition | The detail of the Habit event is displayed, and user can edit and delete own Habit event.
 Basic Flow    | <ol><li>Participant choose a Habit event to view.</li><li>Go to a Habit event page and see all details of the Habit event including history.</li><li>The comment, photo and location can be edit if the Habit is created by the user.</ol>
-Exceptions    | <ol><li>Comment exceeds the input length limit</li><li>The photo size exceeds the limit.</li></ol>
+Exceptions    | <ol><li>Comment exceeds the input length limit or the photo size exceeds the limit. There is an error message shown in the window</ol>
 Qualities | All edits are saved iff the Save confirmation is clicked, Everything is synced when Participant is online. 
 Constraints | Cannot edit Habit event of other participants' Habit event.
 Includes |
@@ -139,6 +152,9 @@ Extends |
 Related Artifacts |
 Notes | 
 Open Issues |
+***
+8. Delete Habit Event
+* removes all history(?)
 ***
 8             | Delete Habit Event
 :-----------: | :----------------
@@ -149,7 +165,7 @@ Trigger       | Able to delete history of Habit event by clicking "Delete".
 Precondition  | Participant logs in and want to delete his history of Habit event.
 Postcondition | All history of Habit event deleted.
 Basic Flow    | <ol><li>Participant choose to delete all history of Habit event.</li><li>Go to a Habit event page.</li><li>Go to editing screen by clicking "Edit" button</li><li>Then click "Delete history" to delete all history of that Habit event.</li><li>Return to the viewing page of that Habit event</li></ol>
-Exceptions    | 
+Exceptions    | <ol><li>Comment exceeds the input length limit or the photo size exceeds the limit. There is an error message shown in the window</ol>
 Qualities | 
 Constraints | Cannot delete Habit event of other participants' Habit event.
 Includes |
@@ -162,11 +178,11 @@ Open Issues |
 :-----------: | :----------------
 Use Case Name | View profile
 Primary Actor | Participant
-Goal          | Participant can edit their profile including personal and security information.
-Trigger       | Able to edit own profile by clicking "edit" button in profile page.
-Precondition  | Participant logs in and want to edit his profile.
-Postcondition | The profile have been edited and saved, then the Participant back to profile page automatically after clicking "Save" button.
-Basic Flow    | <ol><li>Participant choose to update his profile.</li><li>Decide which information he wants to edit between personal information including name, portrait, signature, birthday, and gender which is not hidden,and the security information including password and security question which is hidden from everyone except the user himself.</li><li>Click "Edit" button to be able editing the information in profile.</li><li>The participant chooses to confirm his changes after editing by clicking "Save" button.</li><li>Participant return to the viewing screen of the profile page.</li></ol>
+Goal          | Participant can see his and other participants' profile which including personal information.
+Trigger       | Clicking "Profile" to go to the profile page.
+Precondition  | Participant logs in and want to see profile.
+Postcondition | Participant see the details of profile.
+Basic Flow    | <ol><li>Participant choose to see his profile or someone's profile.</li><li>Participant go to his or someone's mainpage and click "Profile" to go to profile page</li><li>The participant will see several information in the profile page including name, portrait, signature, birthday, and gender</li></ol>
 Exceptions    | 
 Qualities | 
 Constraints | 
@@ -175,6 +191,31 @@ Extends |
 Related Artifacts |
 Notes | 
 Open Issues |
+***
+9             | Edit profile
+:-----------: | :----------------
+Use Case Name | Edit profile
+Primary Actor | Participant
+Goal          | Participant can edit his own profile which including personal information which including name, portrait, signature, birthday, and gender.
+Trigger       | Clicking "Edit" in profile page.
+Precondition  | Participant logs in and want to edit profile.
+Postcondition | Participant edit and save the new information of profile.
+Basic Flow    | <ol><li>Participant choose to edit his profile or someone's profile.</li><li>Participant go to his profile page and click "Edit" to go to edit page</li><li>The participant need to click "Save" button to save the changes.</li><li>Participant will automatically return to the viewing page of profile after clicking "Save".</ol>
+Exceptions    | <ol><li>If portrait is too big, send an error message</li><li>An error message will be shown in window if Participant does not choose a gender.</ol>
+Qualities | All edits are saved iff the Save confirmation is clicked, Everything is synced when Participant is online.
+Constraints | The amount of character for the name is limited, participant cannot exceed the constrained amount of characters. The size of picture for portrait is also limited.The amount of character for the signature is limited, participant cannot exceed the constrained amount of characters.Cannot edit profile of other participants'profile.
+Includes |
+Extends |
+Related Artifacts |
+Notes | 
+Open Issues |
+***
+10. View Habit map
+* from filtered list (?)
+* recent
+* following / own close by
+   * 5 km
+   * highlight among others
 ***
 10            | View Habit map
 :-----------: | :----------------
@@ -241,7 +282,7 @@ Trigger       | Click on follows
 Precondition  | want to edit follows, or go follows' mainpage
 Postcondition | Follows edited(add or remove) and follows checked.
 Basic Flow    | <ol><li>Click Follows Button in MainPage</li><li>Goes to a new page that display lists of follows in several pages.</li><li>Participant add or remove follows</li><li>Participant can click follows' portait to go to their mainpage</li><li>Participant click on the pull down menu</li></ol>
-Exceptions    | 
+Exceptions    | <ol><li>TEST</li></ol>
 Qualities | 
 Constraints | 
 Includes |
