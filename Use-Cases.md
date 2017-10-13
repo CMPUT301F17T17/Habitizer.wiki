@@ -113,23 +113,22 @@ Open Issues |
    * is current only (?)
 * can do offline
    * syncs when connected
-
 6             | Add Habit Event to Habit
 :-----------: | :----------------
-Use Case Name | Add Habit Event to Habit
+Use Case Name | AddHabitEvent
 Primary Actor | Participant
-Goal          | To add a new Habit event to a habit.
-Trigger       | Participant clicks the add new Habit event option.
-Precondition  | Optionally, Participant has some thoughts about the habit and has a photo related to it, also, participant may has specific location for it.
-Postcondition | Participant has his Habit event related to his Habit probably with some comments, photos.
-Basic Flow    | <ol><li>Participant choose a Habit.</li><li>Choose add a new Habit event option to open a new screen.</li><li>Add a new Habit event optionally add comments within 20 characters, photos and a location.</li><li>Participant click "Post" button to save the new Habit event.</li><li>Automatically return to the view screen of the new Habit event</ol>
-Exceptions    | <ol><li>Comment exceeds the input length limit.The photo size exceeds the limit.And there will have a error message shown in window. </li></ol>
-Qualities | All edits are saved iff the Save confirmation is clicked, Everything is synced when Participant is online. comment has limit input length, and photo has limit size.
-Constraints | Comment must within 20 characters, and photo must within 65536 bytes. Cannot add Habit event of other participants' Habit.
+Goal          | To add a new Habit event for a habit.
+Trigger       | Participant clicks the add new Habit event option on any Habit.
+Precondition  | Participant has just performed a habit and wants to log it.
+Postcondition | Participant sees the Habit event on the feeds page.
+Basic Flow    | <ol><li>Participant sees a new page with optional details to add.</li><li>Participant can click the confirmation button and optionally:<li>Add a comment</li><li>Add a photo</li><li>Add current location</li></li><li>After confirmation, Participant is taken to their own feeds page. If cancelled, taken to the Habits page.</li></ol>
+Exceptions    | <ol><li>No GPS error<li>Participant will be asked to turn on location on their device, and is kept on the AddHabitEvent page until location is available or location option is unchecked, or AddHabitEvent is cancelled</li></li><li>Photo too big error<li>If photo is bigger than max size, Participant is asked if they want to resize it to meet constraints. If Yes, then photo is resized and added, else, photo cannot be added</li></li></ol>
+Qualities | Comment is limited and Participant cannot type in more than the constrained amount of characters. Location related to a google map location. Can do this offline, and the new event is synced once online.
+Constraints | Photo size is limited to 65536 bytes. Comment has a 20 character limit. Location needs GPS to be enabled to work.
 Includes |
 Extends |
 Related Artifacts |
-Notes | 
+Notes | Feature idea: sync location later?
 Open Issues |
 ***
 7. View Habit event
@@ -145,7 +144,7 @@ Trigger       | Participant choose a Habit event from Habit.
 Precondition  | Participant logs in and know what Habit event they want to see, and there should have a Habit event.
 Postcondition | The detail of the Habit event is displayed, and user can edit and delete own Habit event.
 Basic Flow    | <ol><li>Participant choose a Habit event to view.</li><li>Go to a Habit event page and see all details of the Habit event including history.</li><li>The comment, photo and location can be edit if the Habit is created by the user.</ol>
-Exceptions    | <ol><li>Comment exceeds the input length limit.The photo size exceeds the limit.And there will have a error message shown in window. </li></ol>
+Exceptions    | <ol><li>Comment exceeds the input length limit</li><li>The photo size exceeds the limit.</li></ol>
 Qualities | All edits are saved iff the Save confirmation is clicked, Everything is synced when Participant is online. 
 Constraints | Cannot edit Habit event of other participants' Habit event.
 Includes |
@@ -167,7 +166,7 @@ Precondition  | Participant logs in and want to delete his history of Habit even
 Postcondition | All history of Habit event deleted.
 Basic Flow    | <ol><li>Participant choose to delete all history of Habit event.</li><li>Go to a Habit event page.</li><li>Go to editing screen by clicking "Edit" button</li><li>Then click "Delete history" to delete all history of that Habit event.</li><li>Return to the viewing page of that Habit event</li></ol>
 Exceptions    | 
-Qualities | Once Delete is clicked, the Habit event will be removed, Everything is synced when Participant is online.
+Qualities | 
 Constraints | Cannot delete Habit event of other participants' Habit event.
 Includes |
 Extends |
@@ -184,9 +183,9 @@ Trigger       | Able to edit own profile by clicking "edit" button in profile pa
 Precondition  | Participant logs in and want to edit his profile.
 Postcondition | The profile have been edited and saved, then the Participant back to profile page automatically after clicking "Save" button.
 Basic Flow    | <ol><li>Participant choose to update his profile.</li><li>Decide which information he wants to edit between personal information including name, portrait, signature, birthday, and gender which is not hidden,and the security information including password and security question which is hidden from everyone except the user himself.</li><li>Click "Edit" button to be able editing the information in profile.</li><li>The participant chooses to confirm his changes after editing by clicking "Save" button.</li><li>Participant return to the viewing screen of the profile page.</li></ol>
-Exceptions    | An error message will show if name or gender is empty.
-Qualities | All edits are saved iff the Save confirmation is clicked, Everything is synced when Participant is online.
-Constraints | Cannot edit Profile of other participants' Profile.
+Exceptions    | 
+Qualities | 
+Constraints | 
 Includes |
 Extends |
 Related Artifacts |
