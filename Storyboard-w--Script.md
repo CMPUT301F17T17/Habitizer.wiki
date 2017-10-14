@@ -7,7 +7,7 @@ SSMAD pulls out his phone, downloads and runs the Habitizer app. He is taken to 
 
 [[https://github.com/CMPUT301F17T17/Habitizer/blob/master/img/Storyboard/1_Title.png]] 
 
-2. SSMAD is now on the home screen, and he sees a big button that looks like an add button. SSMAD is then taken to the Add Habit activity.
+2. SSMAD is now on the home screen, and he sees a big button that looks like an add button. He presses it and SSMAD is then taken to the Add Habit activity.
 
 [[https://github.com/CMPUT301F17T17/Habitizer/blob/master/img/Storyboard/2_HabitTab.png]]
 
