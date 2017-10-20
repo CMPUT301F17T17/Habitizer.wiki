@@ -4,11 +4,10 @@
 
 
 **Participant:** Person currently using the app, may create and manage habits as well as see habits created by other participants within a certain distance.
-https://en.oxforddictionaries.com/definition/participant
+
 
 
 **User:** People that the participant follows, has the same permissions as a participant
-http://www.thefreedictionary.com/computer+user
 
 
 **Field:** Any text boxes or drop down menus that a participant can change or add input to, some mandatory and some optional
