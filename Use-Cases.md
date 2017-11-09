@@ -18,6 +18,7 @@
 1             | Add a Habit
 :-----------: | :----------------
 Use Case Name | AddHabit
+User Story    | As a Participant, I want to be able to add a habit with a reason, frequency, start date, and rating.
 Primary Actor | Participant
 Goal          | To create a new Habit.
 Trigger       | Participant selects the add new Habit option (plus button on Habits page).
@@ -36,6 +37,7 @@ Open Issues |
 2             | View a Habit
 :-----------: | :----------------
 Use Case Name | ViewHabit
+User Story    | As a Participant, I want to be able to view the details and history of a Habit I've made.
 Primary Actor | Participant
 Goal          | To view the details and (optionally) history of an already created Habit
 Trigger       | Participant selects a habit from the habits page (anywhere except add event button) or a valid link from a Habit Event on any feed.
@@ -54,6 +56,7 @@ Open Issues |
 3             | Edit a Habit
 :-----------: | :----------------
 Use Case Name | EditHabit
+User Story    | As a Participant, I want to be able to edit a habit, changing the settings I made on creation. 
 Primary Actor | Participant
 Goal          | To edit any valid detail of personal Habits
 Trigger       | Select any detail as listed in ViewHabit
@@ -72,6 +75,7 @@ Open Issues |
 4             | Delete a Habit
 :-----------: | :----------------
 Use Case Name | DeleteHabit
+User Story    | As a Participant, I want to be able to delete a Habit of mine, removing it from my Habit page. 
 Primary Actor | Participant
 Goal          | To Delete a Habit
 Trigger       | View a Habit and select "Delete" button.
@@ -91,6 +95,7 @@ Open Issues |
 5             | View Feed
 :-----------: | :----------------
 Use Case Name | ViewFeed
+User Story    | As a Participant, I want to be able to see a list of my own Habits, and Habits of the people I follow. 
 Primary Actor | Participant
 Goal          | To get the desired list of habit events
 Trigger       | Participant select "Feed" on top bar.
@@ -109,6 +114,7 @@ Open Issues |
 6             | Add Habit Event to Habit
 :-----------: | :----------------
 Use Case Name | AddHabitEvent
+User Story    | As a Participant, I want to be able to add an instance of a Habit event for a Habit of mine.  
 Primary Actor | Participant
 Goal          | To add a new Habit event for a habit.
 Trigger       | Participant slect add "new Habit event" option on any Habit.
@@ -127,6 +133,7 @@ Open Issues |
 7             | View Habit event
 :-----------: | :----------------
 Use Case Name | ViewHabitEvent
+User Story    | As a Participant, I want to be able to view and edit a Habit event of mine.
 Primary Actor | Participant
 Goal          | Participant can view more details and able to edit Habit event.
 Trigger       | Participant choose a Habit event from Habit.
@@ -145,6 +152,7 @@ Open Issues |
 8             | Delete Habit Event
 :-----------: | :----------------
 Use Case Name | DeleteHabitEvent
+User Story    | As a Participant, I want to be able to delete a Habit Event of mine, removing it from my history. 
 Primary Actor | Participant
 Goal          | Participant can delete the history of Habit event.
 Trigger       | Able to delete history of Habit event by submitting "Delete" button.
@@ -163,12 +171,13 @@ Open Issues |
 9             | See profile
 :-----------: | :----------------
 Use Case Name | SeeProfile
+User Story    | As a Participant, I want to be able to see my own profile or the profile of another Participant. 
 Primary Actor | Participant
 Goal          | Participant can see his and other participants' profile which including personal information.
 Trigger       | Clicking "Profile" to go to the profile page.
 Precondition  | Participant logs in and want to see profile.
 Postcondition | Participant see the details of profile.
-Basic Flow    | <ol><li>Participant choose to see his profile or someone's profile.</li><li>Participant go to his or someone's mainpage and select "Profile" to go to profile page</li><li>The participant will see several information in the profile page including name, portrait, signature, birthday, and gender</li><li>For other participants, participant will see a dynamic follow status, and following status button</li></ol>
+Basic Flow    | <ol><li>Participant choose to see his profile or another Participant's profile.</li><li>Participant go to his or another Participant's mainpage and select "Profile" to go to profile page</li><li>The participant will see several information in the profile page including name, portrait, signature, birthday, and gender</li><li>For other participants, participant will see a dynamic follow status, and following status button</li></ol>
 Exceptions    | 
 Qualities | 
 Constraints | Participant must be online to view Profile by other Participants. Participant cannot edit/delete Profile details by other Participants. It is impossible to load profile history while offline unless own profile.
@@ -181,6 +190,7 @@ Open Issues |
 10            | Edit profile
 :-----------: | :----------------
 Use Case Name | EditProfile
+User Story    | As a Participant, I want to be able to edit my own profile.  
 Primary Actor | Participant
 Goal          | Participant can edit his own profile which including personal information which including name, portrait, signature, birthday, and gender.
 Trigger       | Selecting "Edit" in profile page.
@@ -199,6 +209,7 @@ Open Issues |
 11            | View Habit map
 :-----------: | :----------------
 Use Case Name | ViewHabitMap
+User Story    | As a Participant, I want to see the Habit events of Participants within a 5km radius of me on a map. 
 Primary Actor | Participant
 Goal          | View habits by location.
 Trigger       | Selecting "Habit Map" pull up on the bottom of Feed page.
@@ -214,9 +225,10 @@ Related Artifacts | ViewFeed, SeeProfile
 Notes | 
 Open Issues |
 ***
-12            | Follow participant
+12            | Request to Follow participant
 :-----------: | :----------------
-Use Case Name | FollowParticipant
+Use Case Name | RequestFollowParticipant
+User Story    | As a Participant, I want to be able to request to follow another Participant. 
 Primary Actor | Participant, recieving Participant
 Goal          | Allow participant to request to follow other participants.
 Trigger       | Selecting "Follow" when looking at a Participant's profile.
@@ -236,6 +248,7 @@ Open Issues |
 13            | Handle a follow request
 :-----------: | :----------------
 Use Case Name | HandleFollowRequest
+User Story    | As a Participant, I want to be able to accept or reject a follow request from a requesting Participant. 
 Primary Actor | Participant, Requesting Participant
 Goal          | Allow participant to agree or disagree a follow request, and notify Requesting Participant of the result.
 Trigger       | Social -> Requests -> submit "Approve" or "Reject" on any Participant.
@@ -254,7 +267,8 @@ Open Issues |
 
 14            | View follows
 :-----------: | :----------------
-Title         | ViewFollows
+Use Case Name | ViewFollows
+User Story    | As a Participant, I want to see who I follow and who follows me. 
 Primary Actor | Participant
 Goal          | Look at a list following participants or participants the Participant follows
 Trigger       | Select Social -> following/ followers
@@ -272,7 +286,8 @@ Open Issues |
 ***
 15            | Search Participant
 :-----------: | :----------------
-Title         | SearchParticipant
+Use Case Name | SearchParticipant
+User Story    | As a Participant, I want to be able to search up another Participant by their username. 
 Primary Actor | Participant
 Goal          | Find a Participant
 Trigger       | Submit "Social" button, type something on the bottom search bar, and press enter
@@ -287,4 +302,3 @@ Extends |
 Related Artifacts | SeeProfile
 Notes | 
 Open Issues |
-
