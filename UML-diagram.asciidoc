@@ -1,1 +1,1 @@
-image::http://on-img.com/chart_image/59eda0d9e4b012b70ca181ef.png[UML]
+image::http://on-img.com/chart_image/5a05d3d8e4b0d53d979745fc.png[UML]
