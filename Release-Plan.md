@@ -5,7 +5,7 @@ The following user stories and user cases should be achieved for project part 4:
 <strong>Oct 13 - Nov 13</strong><br />
 <br>
 <ul>
-<li><Strong>This part handles all use cases locally (all networks related will be done in part 5)<Strong></li>
+<li><Strong>This part handles all use cases locally, searching is not available in this part(all networks related will be done in part 5)<Strong></li>
 <li>User sign in and register (including account loading and storage)</li>
 <li>A main page showing user habits list with Feed tab, Social tab and a create habit button</li> 
 <li><strong>Use Case 1</strong> - Add a Habit</li>
@@ -27,6 +27,7 @@ The following user stories and user cases need to be done for project part 5:<br
 <strong>Nov 14 - Dec 4</strong> <br />
 <br>
 <ul>
+<li><Strong>Making them works on network<Strong></li>
 <li>A Social page contains Following, Followers, Requests and Sent Requests buttons link to different Use Cases 
 <li><strong>Use Case 14</strong> - View Follows</li>
 <li>Search other Participant by keywords such as username and habits</li>
