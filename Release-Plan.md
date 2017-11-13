@@ -18,7 +18,7 @@ The following user stories and user cases should be achieved for project part 4:
 <li><strong>Use Case 7</strong> - View Habit Event to Habit</li>
 <li><strong>Use Case 8</strong> - Delete Habit Event</li>
 <li><strong>Use Case 9</strong> - View profile ----COMPLETED NOV 12th, 2017</li>
-<li><strong>Use Case 10</strong> - Edit profile </li> 
+<li><strong>Use Case 10</strong> - Edit profile ----COMPLETED NOV 12th, 2017</li> 
 </ul>
 <hr>
 <h1>Final Prototype</h1> 
