@@ -5,10 +5,10 @@ The following user stories and user cases should be achieved for project part 4:
 <strong>Oct 13 - Nov 13</strong><br />
 <br>
 <ul>
+<li><Strong>This part handles all use cases locally (all networks related will be done in part 5)<Strong></li>
 <li>User sign in and register (including account loading and storage)</li>
 <li>A main page showing user habits list with Feed tab, Social tab and a create habit button</li> 
 <li><strong>Use Case 1</strong> - Add a Habit</li>
-<li>Adjustable importance rating for each new created habit with max(5) as default</li>
 <li><strong>Use Case 2</strong> - View a Habit</li>
 <li><strong>Use Case 3</strong> - Edit a Habit</li>
 <li><strong>Use Case 4</strong> - Delete a Habit</li>
@@ -18,7 +18,7 @@ The following user stories and user cases should be achieved for project part 4:
 <li><strong>Use Case 7</strong> - View Habit Event to Habit</li>
 <li><strong>Use Case 8</strong> - Delete Habit Event</li>
 <li><strong>Use Case 9</strong> - View profile</li>
-<li><strong>Use Case 10</strong> - Edit profile</li>
+<li><strong>Use Case 10</strong> - Edit profile )</li>
 </ul>
 <hr>
 <h1>Final Prototype</h1> 
