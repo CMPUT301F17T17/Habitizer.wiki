@@ -1,1 +1,3 @@
 image::http://on-img.com/chart_image/5a05d3d8e4b0d53d979745fc.png[UML]
+
+http://on-img.com/chart_image/5a05d3d8e4b0d53d979745fc.png
