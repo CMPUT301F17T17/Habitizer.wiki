@@ -11,14 +11,18 @@ The following user stories and user cases should be achieved for project part 4:
 <li>A main page showing user habits list with Feed tab, Social tab and a create habit button ----COMPLETED NOV 10th,2017)</li> 
 <li><strong>Use Case 1</strong> - Add a Habit ----COMPLETED NOV 10th, 2017</li>
 <li><strong>Use Case 2</strong> - View a Habit ----COMPLETED NOV 12th, 2017</li>
+<ul><li>Habits are initialized with some data, not stored for this part</li></ul>
 <li><strong>Use Case 3</strong> - Edit a Habit ----COMPLETED NOV 12th, 2017</li>
 <li><strong>Use Case 4</strong> - Delete a Habit ----COMPLETED NOV 12th, 2017</li>
 <li><strong>Use Case 5</strong> - View Feed ----COMPLETED NOV 10th, 2017</li>
+<ul><li>searching is not available in this part</li></ul>
+<ul><li>All habits in the list would show in here</li></ul>
 <li><strong>Use Case 6</strong> - Add Habit Event to Habit ----COMPLETED NOV 10th, 2017</li>
 <li><strong>Use Case 7</strong> - View Habit Event to Habit ----COMPLETED NOV 12th, 2017</li>
 <li><strong>Use Case 8</strong> - Delete Habit Event ----COMPLETED NOV 12th, 2017</li>
 <li><strong>Use Case 9</strong> - View profile ----COMPLETED NOV 12th, 2017</li>
-<li><strong>Use Case 10</strong> - Edit profile ----COMPLETED NOV 12th, 2017</li> 
+<li><strong>Use Case 10</strong> - Edit profile ----COMPLETED NOV 12th, 2017</li>
+<ul><li>Profile info is stored with gson</li></ul> 
 </ul>
 <hr>
 <h1>Final Prototype</h1> 
