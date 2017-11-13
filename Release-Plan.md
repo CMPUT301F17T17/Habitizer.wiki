@@ -8,16 +8,15 @@ The following user stories and user cases should be achieved for project part 4:
 <li><Strong>This part handles all use cases locally (all networks related will be done in part 5)<Strong></li>
 <li>User sign in and register (including account loading and storage) ----COMPLETED NOV 10th, 2017</li>
 <ul><li>Account info is stored and loaded through gson</li></ul>
-<li>A main page showing user habits list with Feed tab, Social tab and a create habit button</li> 
+<li>A main page showing user habits list with Feed tab, Social tab and a create habit button ----COMPLETED NOV 10th,2017)</li> 
 <li><strong>Use Case 1</strong> - Add a Habit ----COMPLETED NOV 10th, 2017</li>
 <li><strong>Use Case 2</strong> - View a Habit ----COMPLETED NOV 12th, 2017</li>
 <li><strong>Use Case 3</strong> - Edit a Habit ----COMPLETED NOV 12th, 2017</li>
 <li><strong>Use Case 4</strong> - Delete a Habit ----COMPLETED NOV 12th, 2017</li>
 <li><strong>Use Case 5</strong> - View Feed ----COMPLETED NOV 10th, 2017</li>
-<li>Habit events pop-up notification</li>
 <li><strong>Use Case 6</strong> - Add Habit Event to Habit ----COMPLETED NOV 10th, 2017</li>
-<li><strong>Use Case 7</strong> - View Habit Event to Habit</li>
-<li><strong>Use Case 8</strong> - Delete Habit Event</li>
+<li><strong>Use Case 7</strong> - View Habit Event to Habit ----COMPLETED NOV 12th, 2017</li>
+<li><strong>Use Case 8</strong> - Delete Habit Event ----COMPLETED NOV 12th, 2017</li>
 <li><strong>Use Case 9</strong> - View profile ----COMPLETED NOV 12th, 2017</li>
 <li><strong>Use Case 10</strong> - Edit profile ----COMPLETED NOV 12th, 2017</li> 
 </ul>
@@ -36,6 +35,7 @@ The following user stories and user cases need to be done for project part 5:<br
 <li><strong>Use Case 13</strong> - Handle Follow Request</li>
 <li>A Feed page contains a list of participants who is nearby and a view map button to trigger Use Case 11</li>
 <li><strong>Use Case 11</strong> - View Habit map</li>
+<li>Habit events pop-up notification</li>
 </ul>
 <hr>
 <h2>"Wow" Factor</h2>
