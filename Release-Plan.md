@@ -18,7 +18,7 @@ The following user stories and user cases should be achieved for project part 4:
 <li><strong>Use Case 7</strong> - View Habit Event to Habit</li>
 <li><strong>Use Case 8</strong> - Delete Habit Event</li>
 <li><strong>Use Case 9</strong> - View profile</li>
-<li><strong>Use Case 10</strong> - Edit profile )</li>
+<li><strong>Use Case 10</strong> - Edit profile </li>
 </ul>
 <hr>
 <h1>Final Prototype</h1> 
@@ -27,7 +27,7 @@ The following user stories and user cases need to be done for project part 5:<br
 <strong>Nov 14 - Dec 4</strong> <br />
 <br>
 <ul>
-<li><Strong>Making them works on network<Strong></li>
+<li><Strong>Making data store and load through elasticsearch and <Strong></li>
 <li>A Social page contains Following, Followers, Requests and Sent Requests buttons link to different Use Cases 
 <li><strong>Use Case 14</strong> - View Follows</li>
 <li>Search other Participant by keywords such as username and habits</li>
