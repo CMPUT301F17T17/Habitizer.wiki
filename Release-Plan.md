@@ -6,7 +6,8 @@ The following user stories and user cases should be achieved for project part 4:
 <br>
 <ul>
 <li><Strong>This part handles all use cases locally (all networks related will be done in part 5)<Strong></li>
-<li>User sign in and register (including account loading and storage)</li>
+<li>User sign in and register (including account loading and storage) ----COMPLETED NOV 10th, 2017</li>
+<ul><li>Account info is stored and loaded through gson</li></ul>
 <li>A main page showing user habits list with Feed tab, Social tab and a create habit button</li> 
 <li><strong>Use Case 1</strong> - Add a Habit ----COMPLETED NOV 10th, 2017</li>
 <li><strong>Use Case 2</strong> - View a Habit ----COMPLETED NOV 12th, 2017</li>
