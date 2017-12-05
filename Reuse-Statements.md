@@ -23,3 +23,8 @@
 - Author: keshav.bahadoor
 - Accessed November 12th, 2017
 - Used as reference for getting permission from app for location 
+
+5. FROM: https://gist.github.com/iainconnor/8605514
+- Author: iainconnor
+- Accessed November 25th, 2017
+- Used as reference for git ignore to fix build issues
