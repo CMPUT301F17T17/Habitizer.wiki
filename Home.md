@@ -1,4 +1,4 @@
 Welcome to the Habitizer wiki!
  
-Video v0.8
-https://www.youtube.com/watch?v=jO3Kz8WOmTY&ab_channel=SimonChau
+Video v0.9
+https://www.youtube.com/watch?v=Yfsrl5vHsf4&feature=youtu.be&ab_channel=SimonChau
