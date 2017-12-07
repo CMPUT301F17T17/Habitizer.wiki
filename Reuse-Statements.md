@@ -24,7 +24,37 @@
 - Accessed November 12th, 2017
 - Used as reference for getting permission from app for location 
 
-5. FROM: https://gist.github.com/iainconnor/8605514
+6. FROM: https://www.youtube.com/watch?v=Z3mKhMkdUFk&feature=youtu.be
+- Author: Vivian Aranha 
+- Accessed November 13th, 2017
+- Used as reference for map
+
+7. FROM: https://gist.github.com/iainconnor/8605514
 - Author: iainconnor
 - Accessed November 25th, 2017
 - Used as reference for git ignore to fix build issues
+
+8. FROM: https://stackoverflow.com/questions/30343011/how-to-check-if-an-android-device-is-online
+- Author: Bidhan A
+- Accessed December 4th, 2017
+- Used to check if android device is online
+
+9. FROM: https://alvinalexander.com/source-code/android/android-how-load-image-file-and-set-imageview
+- Author: Alvin Alexander
+- Accessed December 4th, 2017
+- Used as reference for loading image file and setting image view
+
+10. FROM: https://developer.amazon.com/docs/maps/display-interactive.html
+- Author: Amazon, UNKNOWN 
+- Accessed December 4th, 2017
+- Used as reference for displaying interactive map
+
+11. FROM: https://stackoverflow.com/questions/40142331/how-to-request-location-permission-on-android-6
+- Author: Daniel Nugent
+- Accessed December 4th, 2017 
+- Used as reference for requesting location permission
+
+12. FROM: https://stackoverflow.com/questions/3496269/how-do-i-put-a-border-around-an-android-textview
+- Author: Konstantin Burov
+- Accessed December 4th, 2017
+- Used as reference for putting border around textview
