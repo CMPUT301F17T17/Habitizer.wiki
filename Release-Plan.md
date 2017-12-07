@@ -31,12 +31,12 @@ The following user stories and user cases need to be done for project part 5:<br
 <strong>Nov 14 - Dec 4</strong> <br />
 <br>
 <ul>
-<li><Strong>Making data store and load through elasticsearch<Strong></li>
-<li>A Social page contains Following, Followers, Requests and Sent Requests buttons link to different Use Cases 
-<li><strong>Use Case 14</strong> - View Follows</li>
-<li>Search other Participant by keywords such as username and habits</li>
-<li><strong>Use Case 12</strong> - Follow Participant</li>
-<li><strong>Use Case 13</strong> - Handle Follow Request</li>
+<li><Strong>Making data store and load through elasticsearch<Strong> ----COMPLETED DEC 4th, 2017</li>
+<li>A Social page contains Following, Followers, Requests and Sent Requests buttons link to different Use Cases ----COMPLETED DEC 4th, 2017
+<li><strong>Use Case 14</strong> - View Follows ----COMPLETED DEC 5th, 2017</li>
+<li>Search other Participant by keywords such as username and habits ----COMPLETED DEC 4th, 2017</li>
+<li><strong>Use Case 12</strong> - Follow Participant ----COMPLETED DEC 5th, 2017</li>
+<li><strong>Use Case 13</strong> - Handle Follow Request ----COMPLETED DEC 5th, 2017</li>
 <li>A Feed page contains a list of participants who is nearby and a view map button to trigger Use Case 11</li>
 <li><strong>Use Case 11</strong> - View Habit map</li>
 <li>Habit events pop-up notification</li>
