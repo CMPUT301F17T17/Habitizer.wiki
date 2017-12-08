@@ -46,5 +46,5 @@ The following user stories and user cases need to be done for project part 5:<br
 Non-trivial requirement that need to be approved:<br \>
 <br>
 <ul>
-<li>Like and dislike button for habit events for encouragement or shaming</li>
+<li>Password for security and privacy</li>
 <ul>
