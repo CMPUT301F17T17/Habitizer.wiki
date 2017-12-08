@@ -46,5 +46,5 @@ The following user stories and user cases need to be done for project part 5:<br
 Non-trivial requirement that need to be approved:<br \>
 <br>
 <ul>
-<li>Password for security and privacy</li>
+<li>Password for security and privacy ----COMPLETED DEC 4th, 2017</li>
 <ul>
