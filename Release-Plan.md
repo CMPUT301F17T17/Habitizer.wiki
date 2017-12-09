@@ -31,7 +31,7 @@ The following user stories and user cases need to be done for project part 5:<br
 <strong>Nov 14 - Dec 4</strong> <br />
 <br>
 <ul>
-<li><Strong>Making data store and load through elasticsearch<Strong> ----COMPLETED DEC 4th, 2017</li>
+<li>Making data store and load through elasticsearch ----COMPLETED DEC 4th, 2017</li>
 <li>A Social page contains Following, Followers, Requests and Sent Requests buttons link to different Use Cases ----COMPLETED DEC 4th, 2017
 <li><strong>Use Case 14</strong> - View Follows ----COMPLETED DEC 5th, 2017</li>
 <li>Search other Participant by keywords such as username and habits ----COMPLETED DEC 4th, 2017</li>
@@ -43,7 +43,6 @@ The following user stories and user cases need to be done for project part 5:<br
 </ul>
 <hr>
 <h2>"Wow" Factor</h2>
-Non-trivial requirement that need to be approved:<br \>
 <br>
 <ul>
 <li>Password for security and privacy ----COMPLETED DEC 4th, 2017</li>
